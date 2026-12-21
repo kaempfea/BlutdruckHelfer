@@ -1,0 +1,25 @@
+{
+  "name": "blutdruckhelfer",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "build": "node build.mjs",
+    "preview": "python3 -m http.server 8080 -d dist"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/kaempfea/BlutdruckHelfer.git"
+  },
+  "keywords": [],
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/kaempfea/BlutdruckHelfer/issues"
+  },
+  "homepage": "https://github.com/kaempfea/BlutdruckHelfer#readme",
+  "devDependencies": {
+    "@fontsource/atkinson-hyperlegible": "^5.3.1",
+    "@fontsource/source-serif-4": "^5.3.2",
+    "tailwindcss": "^3.4.19"
+  }
+}

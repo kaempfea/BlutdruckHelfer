@@ -1,0 +1,334 @@
+
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Blutdruck-Tagebuch &amp; Arztgespräch-Checkliste · BlutdruckHelfer</title>
+  <meta name="description" content="Datenschutzfreundliches Blutdruck-Tagebuch mit Durchschnittsberechnung und Druckansicht sowie interaktive Checkliste für das Arztgespräch. Alle Daten bleiben lokal auf Ihrem Gerät.">
+  <meta name="theme-color" content="#FAF9F6">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <!-- DSGVO: keine externen Skripte, Schriften, Tracker oder CDNs. Alles wird lokal ausgeliefert. -->
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; style-src 'self'; script-src 'self'; font-src 'self'; connect-src 'none'; frame-src 'none'; object-src 'none'; base-uri 'self'; form-action 'none'">
+  <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="assets/fonts/atkinson-400.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="assets/site.css">
+  <script src="assets/js/fontsize-init.js"></script>
+</head>
+
+<body>
+<a href="#main" class="skip-link sr-only focus:not-sr-only focus:fixed focus:left-4 focus:top-4 focus:z-[100] focus:rounded-xl focus:bg-navy focus:px-5 focus:py-3 focus:font-bold focus:text-white">Zum Inhalt springen</a>
+
+<header role="banner" class="sticky top-0 z-50 border-b border-cream-200 bg-cream/95 backdrop-blur supports-[backdrop-filter]:bg-cream/85">
+  <div class="container-page flex items-center gap-3 py-3">
+    <a href="index.html" class="mr-auto flex items-center gap-2.5 rounded-lg py-1 font-serif text-xl font-semibold text-navy" aria-label="BlutdruckHelfer – zur Startseite">
+      <svg aria-hidden="true" viewBox="0 0 32 32" class="h-9 w-9"><rect width="32" height="32" rx="9" fill="#4A7C59"/><path d="M16 24s-7-4.3-7-9.4A3.9 3.9 0 0 1 16 12a3.9 3.9 0 0 1 7 2.6C23 19.7 16 24 16 24z" fill="#FAF9F6"/><path d="M8 17h4l1.5-2.5 2 4 1.5-2.5H24" fill="none" stroke="#1E3A5F" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      <span>Blutdruck<span class="text-sage-700">Helfer</span></span>
+    </a>
+
+    <nav aria-label="Hauptnavigation" class="hidden lg:block">
+      <ul class="flex items-center gap-0.5" role="list">
+        <li><a class="nav-link" data-nav="start" href="index.html">Start</a></li>
+        <li><a class="nav-link" data-nav="grundlagen" href="grundlagen.html">Grundlagen</a></li>
+        <li><a class="nav-link" data-nav="blutdruck" href="blutdruck.html">Blutdruck</a></li>
+        <li><a class="nav-link" data-nav="alltag" href="alltag.html">Alltag &amp; Sport</a></li>
+        <li><a class="nav-link" data-nav="helfer" aria-current="page" href="helfer.html">Helfer</a></li>
+        <li><a class="nav-link" data-nav="glossar" href="glossar.html">Glossar</a></li>
+      </ul>
+    </nav>
+
+    <div class="no-print hidden items-center rounded-xl border border-cream-200 bg-white sm:flex" role="group" aria-label="Schriftgröße">
+      <button type="button" class="h-11 w-10 rounded-l-xl font-bold text-navy hover:bg-navy-50" data-fs-step="-1" aria-label="Schrift verkleinern">A−</button>
+      <button type="button" class="h-11 w-10 rounded-r-xl text-lg font-bold text-navy hover:bg-navy-50" data-fs-step="1" aria-label="Schrift vergrößern">A+</button>
+    </div>
+
+    <a href="notfall.html" class="btn min-h-[44px] whitespace-nowrap bg-coral-700 px-3.5 py-2 text-base text-white hover:bg-[#8a301e]" data-nav="notfall" aria-label="Notfall-Warnzeichen – Notruf 112">
+      <svg aria-hidden="true" viewBox="0 0 24 24" class="h-5 w-5 shrink-0" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg>
+      <span>Notfall · 112</span>
+    </a>
+
+    <button type="button" class="no-print inline-flex h-11 w-11 items-center justify-center rounded-xl border border-cream-200 bg-white text-navy lg:hidden" aria-expanded="false" aria-controls="mobile-nav" data-menu-toggle>
+      <span class="sr-only">Menü öffnen</span>
+      <svg aria-hidden="true" viewBox="0 0 24 24" class="h-6 w-6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+    </button>
+  </div>
+
+  <nav id="mobile-nav" aria-label="Hauptnavigation (mobil)" class="hidden border-t border-cream-200 bg-cream lg:hidden">
+    <ul class="container-page grid gap-1 py-3" role="list">
+      <li><a class="nav-link w-full" data-nav="start" href="index.html">Start</a></li>
+      <li><a class="nav-link w-full" data-nav="grundlagen" href="grundlagen.html">Grundlagen</a></li>
+      <li><a class="nav-link w-full" data-nav="blutdruck" href="blutdruck.html">Blutdruck messen</a></li>
+      <li><a class="nav-link w-full" data-nav="alltag" href="alltag.html">Alltag &amp; Bewegung</a></li>
+      <li><a class="nav-link w-full" data-nav="helfer" aria-current="page" href="helfer.html">Tagebuch &amp; Checkliste</a></li>
+      <li><a class="nav-link w-full" data-nav="glossar" href="glossar.html">Glossar &amp; Quellen</a></li>
+      <li class="mt-2 flex gap-2" role="group" aria-label="Schriftgröße">
+        <button type="button" class="btn-ghost flex-1" data-fs-step="-1">Schrift A−</button>
+        <button type="button" class="btn-ghost flex-1" data-fs-step="1">Schrift A+</button>
+      </li>
+    </ul>
+  </nav>
+</header>
+
+
+<main id="main">
+  <header class="container-page pb-6 pt-12 no-print">
+    <p class="eyebrow">Interaktive Helfer · 100 % lokal &amp; privat</p>
+    <h1 class="mt-3 text-4xl font-semibold sm:text-5xl">Tagebuch &amp; Checkliste für Ihr Arztgespräch</h1>
+    <p class="lead mt-5 max-w-prose">Beide Werkzeuge speichern Ihre Eingaben <strong>ausschließlich in Ihrem Browser</strong> auf diesem Gerät. Es werden keine Daten an einen Server übertragen. Sie können alles jederzeit ausdrucken oder löschen.</p>
+    <div class="mt-6 flex flex-wrap gap-3">
+      <a class="btn-primary" href="#tagebuch">Blutdruck-Tagebuch</a>
+      <a class="btn-ghost" href="#checkliste">Arztgespräch-Checkliste</a>
+    </div>
+  </header>
+
+  <!-- ==================== 1. BLUTDRUCK-TAGEBUCH ==================== -->
+  <section id="tagebuch" aria-labelledby="h-tagebuch" class="container-page mt-10 scroll-mt-28">
+    <div class="print-only mb-6 border-b border-ink pb-3">
+      <h1 class="font-serif text-2xl font-bold">Blutdruck-Tagebuch für das Arztgespräch</h1>
+      <p class="mt-1 text-sm">Erstellt mit BlutdruckHelfer · Druckdatum: <span data-print-date></span></p>
+    </div>
+
+    <div class="flex flex-wrap items-end justify-between gap-4 no-print">
+      <div>
+        <p class="eyebrow">Werkzeug 1</p>
+        <h2 id="h-tagebuch" class="h-section mt-1">Blutdruck-Tagebuch &amp; Rechner</h2>
+      </div>
+      <div class="flex flex-wrap gap-2">
+        <button type="button" class="btn-primary" data-print="tagebuch">Für Arztgespräch drucken</button>
+        <button type="button" class="btn-ghost" id="bp-export-csv">Als CSV speichern</button>
+      </div>
+    </div>
+
+    <!-- Persönlicher Zielwert (optional) -->
+    <div class="card mt-6 bg-navy-50/60 p-5 sm:p-6">
+      <div class="flex flex-wrap items-end justify-between gap-4">
+        <div class="max-w-prose">
+          <h3 class="text-xl font-semibold">Mein ärztlich vereinbarter Zielwert (optional)</h3>
+          <p class="mt-1 text-base text-ink-soft no-print">Tragen Sie hier den Zielwert ein, den Ihre Ärztin oder Ihr Arzt für Ihre Heimmessung festgelegt hat. Er erscheint auch auf dem Ausdruck.</p>
+        </div>
+        <form id="bp-target-form" class="no-print flex flex-wrap items-end gap-3" novalidate>
+          <div class="field w-28">
+            <label for="target-sys" class="text-sm">Systole</label>
+            <input id="target-sys" type="number" inputmode="numeric" min="80" max="200" placeholder="z. B. 125">
+          </div>
+          <div class="field w-28">
+            <label for="target-dia" class="text-sm">Diastole</label>
+            <input id="target-dia" type="number" inputmode="numeric" min="50" max="130" placeholder="z. B. 80">
+          </div>
+          <button type="submit" class="btn-sage">Speichern</button>
+        </form>
+      </div>
+      <p id="bp-target-display" class="mt-3 text-base font-bold text-navy" aria-live="polite"></p>
+    </div>
+
+    <!-- Eingabeformular -->
+    <form id="bp-form" class="card no-print mt-6 p-6 sm:p-8" novalidate>
+      <h3 class="text-2xl font-semibold">Neue Messung eintragen</h3>
+      <p class="mt-1 text-base text-ink-soft">Tipp: Vor dem Messen 5 Minuten ruhig sitzen. Bei Doppelmessung können Sie beide Werte eintragen oder den zweiten bzw. den Mittelwert notieren. <a class="link" href="blutdruck.html#anleitung">Mess-Anleitung ansehen</a></p>
+
+      <div class="mt-6 grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
+        <div class="field">
+          <label for="bp-date">Datum</label>
+          <input id="bp-date" name="date" type="date" required>
+        </div>
+        <div class="field">
+          <label for="bp-time">Uhrzeit</label>
+          <input id="bp-time" name="time" type="time" required>
+        </div>
+        <div class="field">
+          <label for="bp-period">Tageszeit</label>
+          <select id="bp-period" name="period">
+            <option value="morgens">Morgens (vor Medikamenten)</option>
+            <option value="abends">Abends</option>
+            <option value="sonstige">Sonstige Zeit</option>
+          </select>
+        </div>
+        <div class="field">
+          <label for="bp-sys">Oberer Wert – <span class="term"><button type="button" class="term-btn" aria-expanded="false" aria-controls="tt-25" aria-describedby="tt-25">Systole<span class="term-i" aria-hidden="true">ⓘ</span></button><span class="term-pop" id="tt-25"><strong>Systole (oberer Wert):</strong> Die Phase, in der sich das Herz zusammenzieht und Blut in die Gefäße pumpt. Der dabei gemessene Druck ist der obere, höhere Blutdruckwert. <a class="term-more" href="glossar.html#g-systole">Im Glossar ansehen</a></span></span> (mmHg)</label>
+          <input id="bp-sys" name="sys" type="number" inputmode="numeric" min="60" max="280" required placeholder="z. B. 126">
+        </div>
+        <div class="field">
+          <label for="bp-dia">Unterer Wert – <span class="term"><button type="button" class="term-btn" aria-expanded="false" aria-controls="tt-26" aria-describedby="tt-26">Diastole<span class="term-i" aria-hidden="true">ⓘ</span></button><span class="term-pop" id="tt-26"><strong>Diastole (unterer Wert):</strong> Die Phase, in der das Herz sich entspannt und wieder mit Blut füllt. Der dabei gemessene Druck ist der untere, niedrigere Blutdruckwert. <a class="term-more" href="glossar.html#g-diastole">Im Glossar ansehen</a></span></span> (mmHg)</label>
+          <input id="bp-dia" name="dia" type="number" inputmode="numeric" min="35" max="180" required placeholder="z. B. 78">
+        </div>
+        <div class="field">
+          <label for="bp-pulse">Puls (Schläge/Min., optional)</label>
+          <input id="bp-pulse" name="pulse" type="number" inputmode="numeric" min="30" max="220" placeholder="z. B. 64">
+        </div>
+      </div>
+
+      <div class="field mt-5">
+        <label for="bp-note">Notiz (optional)</label>
+        <input id="bp-note" name="note" type="text" maxlength="140" placeholder="z. B. nach 5 Min. Ruhe, linker Arm, Medikament eingenommen">
+      </div>
+
+      <div id="bp-feedback" class="mt-4 text-base font-bold" role="status" aria-live="polite"></div>
+
+      <div class="mt-6 flex flex-wrap items-center gap-4">
+        <button type="submit" class="btn-primary">Messung speichern</button>
+        <span class="text-sm text-ink-soft">Wird nur lokal im Browser gespeichert.</span>
+      </div>
+    </form>
+
+    <!-- Auswertung / Rechner -->
+    <div class="mt-8">
+      <div class="flex flex-wrap items-center justify-between gap-4">
+        <h3 class="text-2xl font-semibold">Ihre Durchschnittswerte</h3>
+        <div class="no-print flex flex-wrap gap-2" role="group" aria-label="Zeitraum filtern">
+          <button type="button" class="btn-ghost min-h-[40px] px-3 py-1.5 text-base" data-bp-range="7" aria-pressed="true">Letzte 7 Tage</button>
+          <button type="button" class="btn-ghost min-h-[40px] px-3 py-1.5 text-base" data-bp-range="30" aria-pressed="false">Letzte 30 Tage</button>
+          <button type="button" class="btn-ghost min-h-[40px] px-3 py-1.5 text-base" data-bp-range="all" aria-pressed="false">Alle</button>
+        </div>
+      </div>
+
+      <div class="mt-4 grid gap-4 sm:grid-cols-2 lg:grid-cols-4" aria-live="polite">
+        <div class="card p-5">
+          <p class="text-sm font-bold uppercase tracking-wide text-ink-soft">Gesamt-Durchschnitt</p>
+          <p id="stat-all" class="mt-2 font-serif text-3xl font-semibold text-navy">– / – <span class="text-base font-sans font-normal text-ink-soft">mmHg</span></p>
+          <p id="stat-count" class="mt-1 text-sm text-ink-soft">0 Messungen</p>
+        </div>
+        <div class="card p-5">
+          <p class="text-sm font-bold uppercase tracking-wide text-ink-soft">Morgens (Ø)</p>
+          <p id="stat-morning" class="mt-2 font-serif text-3xl font-semibold text-navy">– / –</p>
+          <p id="stat-morning-n" class="mt-1 text-sm text-ink-soft">0 Messungen</p>
+        </div>
+        <div class="card p-5">
+          <p class="text-sm font-bold uppercase tracking-wide text-ink-soft">Abends (Ø)</p>
+          <p id="stat-evening" class="mt-2 font-serif text-3xl font-semibold text-navy">– / –</p>
+          <p id="stat-evening-n" class="mt-1 text-sm text-ink-soft">0 Messungen</p>
+        </div>
+        <div class="card p-5">
+          <p class="text-sm font-bold uppercase tracking-wide text-ink-soft">Puls (Ø)</p>
+          <p id="stat-pulse" class="mt-2 font-serif text-3xl font-semibold text-navy">– <span class="text-base font-sans font-normal text-ink-soft">/Min.</span></p>
+          <p class="mt-1 text-sm text-ink-soft">über erfasste Werte</p>
+        </div>
+      </div>
+
+      <p class="mt-4 text-base text-ink-soft">Die Auswertung ersetzt keine ärztliche Beurteilung. Bringen Sie den Ausdruck zum nächsten Termin mit. <span class="src-row"><a class="src-badge" href="https://www.hochdruckliga.de/betroffene/blutdruckmessung" target="_blank" rel="noopener noreferrer" title="Deutsche Hochdruckliga e.V. DHL® – Blutdruck richtig messen – Hinweise zur Heimblutdruckmessung, Manschette, Messgeräten und Dokumentation"><svg aria-hidden="true" viewBox="0 0 20 20" class="h-3.5 w-3.5 shrink-0" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 10h9M9 5l5 5-5 5"/></svg><span>Quelle: Deutsche Hochdruckliga: Richtig messen&nbsp;↗</span><span class="sr-only"> (externer Link, öffnet in neuem Tab)</span></a><a class="src-badge" href="https://doi.org/10.1093/eurheartj/ehae178" target="_blank" rel="noopener noreferrer" title="European Society of Cardiology (ESC) – 2024 ESC Guidelines for the management of elevated blood pressure and hypertension. McEvoy JW et al. Eur Heart J 2024;45:3912–4018."><svg aria-hidden="true" viewBox="0 0 20 20" class="h-3.5 w-3.5 shrink-0" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 10h9M9 5l5 5-5 5"/></svg><span>Quelle: ESC-Leitlinie Bluthochdruck 2024&nbsp;↗</span><span class="sr-only"> (externer Link, öffnet in neuem Tab)</span></a></span></p>
+    </div>
+
+    <!-- Tabelle der Messwerte -->
+    <div class="card mt-6 overflow-x-auto p-4 sm:p-6">
+      <div class="mb-4 flex flex-wrap items-center justify-between gap-3">
+        <h3 class="text-xl font-semibold">Gespeicherte Messwerte</h3>
+        <button type="button" id="bp-clear-all" class="no-print text-sm font-bold text-coral-700 underline underline-offset-4 hover:text-coral">Alle Einträge löschen</button>
+      </div>
+      <table class="w-full text-left text-base">
+        <thead>
+          <tr class="border-b-2 border-cream-200 text-sm uppercase tracking-wide text-ink-soft">
+            <th class="py-2 pr-3">Datum &amp; Zeit</th>
+            <th class="py-2 pr-3">Tageszeit</th>
+            <th class="py-2 pr-3">Blutdruck (mmHg)</th>
+            <th class="py-2 pr-3">Puls</th>
+            <th class="py-2 pr-3">Notiz</th>
+            <th class="no-print py-2 text-right">Aktion</th>
+          </tr>
+        </thead>
+        <tbody id="bp-tbody">
+          <tr><td colspan="6" class="py-6 text-center text-ink-soft">Noch keine Messwerte eingetragen.</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <!-- ==================== 2. ARZTGESPRÄCH-CHECKLISTE ==================== -->
+  <section id="checkliste" aria-labelledby="h-checkliste" class="container-page mt-20 scroll-mt-28">
+    <div class="print-only mb-6 border-b border-ink pb-3">
+      <h1 class="font-serif text-2xl font-bold">Meine Fragen für das Arztgespräch</h1>
+      <p class="mt-1 text-sm">Erstellt mit BlutdruckHelfer · Druckdatum: <span data-print-date></span></p>
+    </div>
+
+    <div class="grid gap-10 lg:grid-cols-[1.15fr_0.85fr] lg:items-start">
+      <div>
+        <p class="eyebrow">Werkzeug 2</p>
+        <h2 id="h-checkliste" class="h-section mt-1">Arztgespräch-Checkliste</h2>
+        <p class="lead mt-4">Im Sprechzimmer vergisst man leicht eine wichtige Frage. Haken Sie an, was Sie beim nächsten Termin ansprechen möchten, ergänzen Sie eigene Punkte und drucken Sie Ihre Liste aus.</p>
+        <div class="no-print mt-6 flex flex-wrap items-center gap-3">
+          <button type="button" class="btn-primary" data-print="checkliste">Checkliste drucken</button>
+          <button type="button" class="btn-ghost" id="cl-reset">Auswahl zurücksetzen</button>
+          <span id="cl-counter" class="text-base font-bold text-sage-700" aria-live="polite"></span>
+        </div>
+      </div>
+
+      <figure class="fig no-print">
+        <picture>
+          <source srcset="assets/img/arztgespraech.webp" type="image/webp">
+          <img src="assets/img/arztgespraech.jpg" width="1152" height="864" class="w-full" loading="lazy" alt="Warme Illustration: Eine ältere Patientin und ein Angehöriger sitzen in einem hellen Sprechzimmer gegenüber einer freundlichen Ärztin. Die Patientin hält eine ausgedruckte Checkliste in der Hand.">
+        </picture>
+        <figcaption>Gut vorbereitet ins Gespräch: Eine mitgebrachte Fragenliste – gern zusammen mit einer Vertrauensperson – schafft Ruhe und Klarheit.</figcaption>
+      </figure>
+    </div>
+
+    <!-- Fragen-Gruppen (gerendert + gespeichert via helfer.js) -->
+    <div id="cl-groups" class="mt-10 grid gap-6 lg:grid-cols-2"></div>
+
+    <!-- Eigene Frage hinzufügen -->
+    <form id="cl-add-form" class="card no-print mt-6 p-6" novalidate>
+      <h3 class="text-xl font-semibold">Eigene Frage hinzufügen</h3>
+      <div class="mt-4 flex flex-col gap-3 sm:flex-row">
+        <div class="field flex-1">
+          <label for="cl-custom-input" class="sr-only">Ihre eigene Frage</label>
+          <input id="cl-custom-input" type="text" maxlength="200" placeholder="z. B. Darf ich im Urlaub in die Berge oder fliegen?">
+        </div>
+        <button type="submit" class="btn-sage shrink-0">Hinzufügen</button>
+      </div>
+    </form>
+
+    <div class="mt-4"><span class="src-row"><a class="src-badge" href="https://www.gesundheitsinformation.de/entscheidungshilfe-brustaorten-aneurysma-welche-behandlungsmoeglichkeiten-habe-ich.html" target="_blank" rel="noopener noreferrer" title="IQWiG – Gesundheitsinformation.de – Entscheidungshilfe: Brustaorten-Aneurysma – welche Behandlungsmöglichkeiten habe ich? (erstellt 15.01.2025)"><svg aria-hidden="true" viewBox="0 0 20 20" class="h-3.5 w-3.5 shrink-0" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 10h9M9 5l5 5-5 5"/></svg><span>Quelle: IQWiG: Brustaorten-Aneurysma&nbsp;↗</span><span class="sr-only"> (externer Link, öffnet in neuem Tab)</span></a><a class="src-badge" href="https://www.hochdruckliga.de/betroffene/blutdruckmessung" target="_blank" rel="noopener noreferrer" title="Deutsche Hochdruckliga e.V. DHL® – Blutdruck richtig messen – Hinweise zur Heimblutdruckmessung, Manschette, Messgeräten und Dokumentation"><svg aria-hidden="true" viewBox="0 0 20 20" class="h-3.5 w-3.5 shrink-0" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 10h9M9 5l5 5-5 5"/></svg><span>Quelle: Deutsche Hochdruckliga: Richtig messen&nbsp;↗</span><span class="sr-only"> (externer Link, öffnet in neuem Tab)</span></a><a class="src-badge" href="https://doi.org/10.1093/eurheartj/ehae179" target="_blank" rel="noopener noreferrer" title="European Society of Cardiology (ESC) – 2024 ESC Guidelines for the management of peripheral arterial and aortic diseases. Mazzolai L et al. Eur Heart J 2024;45(36):3538–3700."><svg aria-hidden="true" viewBox="0 0 20 20" class="h-3.5 w-3.5 shrink-0" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 10h9M9 5l5 5-5 5"/></svg><span>Quelle: ESC-Leitlinie Aortenerkrankungen 2024&nbsp;↗</span><span class="sr-only"> (externer Link, öffnet in neuem Tab)</span></a></span></div>
+  </section>
+</main>
+
+<aside aria-label="Wichtiger Hinweis" class="mt-20 border-y border-navy-100 bg-navy-50">
+  <div class="container-page flex flex-col gap-4 py-8 sm:flex-row sm:items-start">
+    <svg aria-hidden="true" viewBox="0 0 24 24" class="h-8 w-8 shrink-0 text-navy" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="10"/><path d="M12 8h.01M11 12h1v5h1"/></svg>
+    <div class="max-w-prose">
+      <p class="font-serif text-xl font-semibold text-navy">Diese Website ersetzt keine ärztliche Beratung.</p>
+      <p class="mt-2">Sie hilft Ihnen, Ihre Erkrankung besser zu verstehen und Gespräche mit Ihrem Behandlungsteam vorzubereiten. Ihre persönlichen Zielwerte, Medikamente und Belastungsgrenzen legen Sie immer gemeinsam mit Ihrer Ärztin oder Ihrem Arzt fest. Ändern Sie Ihre Behandlung nie eigenständig.</p>
+      <p class="mt-3 font-bold">Bei akuten Beschwerden: <a class="text-coral-700 underline underline-offset-4" href="tel:112">Notruf 112</a> · Ärztlicher Bereitschaftsdienst: <a class="link" href="tel:116117">116 117</a></p>
+    </div>
+  </div>
+</aside>
+
+<footer role="contentinfo" class="bg-navy-900 text-white">
+  <div class="container-page grid gap-10 py-12 sm:grid-cols-2 lg:grid-cols-4">
+    <div>
+      <p class="font-serif text-xl font-semibold">BlutdruckHelfer</p>
+      <p class="mt-2 text-base text-navy-100">Ruhige, leitlinienbasierte Informationen zu Bluthochdruck bei Herz- und Aortenaneurysma.</p>
+    </div>
+    <nav aria-label="Inhalte">
+      <p class="font-bold">Inhalte</p>
+      <ul class="mt-3 space-y-2 text-base text-navy-100" role="list">
+        <li><a class="hover:underline" href="grundlagen.html">Grundlagenwissen</a></li>
+        <li><a class="hover:underline" href="blutdruck.html">Blutdruck richtig messen</a></li>
+        <li><a class="hover:underline" href="alltag.html">Alltag &amp; Bewegung</a></li>
+        <li><a class="hover:underline" href="notfall.html">Notfall-Warnzeichen</a></li>
+      </ul>
+    </nav>
+    <nav aria-label="Werkzeuge">
+      <p class="font-bold">Werkzeuge &amp; Wissen</p>
+      <ul class="mt-3 space-y-2 text-base text-navy-100" role="list">
+        <li><a class="hover:underline" href="helfer.html#tagebuch">Blutdruck-Tagebuch</a></li>
+        <li><a class="hover:underline" href="helfer.html#checkliste">Arztgespräch-Checkliste</a></li>
+        <li><a class="hover:underline" href="glossar.html">Glossar</a></li>
+        <li><a class="hover:underline" href="glossar.html#quellen">Quellenverzeichnis</a></li>
+      </ul>
+    </nav>
+    <div>
+      <p class="font-bold">Rechtliches</p>
+      <ul class="mt-3 space-y-2 text-base text-navy-100" role="list">
+        <li><a class="hover:underline" href="datenschutz.html">Datenschutz</a></li>
+        <li><a class="hover:underline" href="datenschutz.html#impressum">Impressum</a></li>
+      </ul>
+      <p class="mt-4 text-sm text-navy-100">Keine Cookies · keine Tracker · Tagebuchdaten bleiben nur auf Ihrem Gerät.</p>
+    </div>
+  </div>
+  <div class="border-t border-white/10">
+    <p class="container-page py-5 text-sm text-navy-100">© 2026 BlutdruckHelfer · Medizinischer Inhaltsstand: Dezember 2026 · <span class="placeholder !bg-transparent !text-amber-50">[PLATZHALTER: Name der medizinisch verantwortlichen Ärztin / des Arztes &amp; Datum der Freigabe]</span></p>
+  </div>
+</footer>
+
+<script src="assets/js/main.js" defer></script>
+
+<script src="assets/js/helfer.js" defer></script>
+</body>
+</html>

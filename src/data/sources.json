@@ -1,0 +1,159 @@
+{
+  "_info": "Zentrales Quellenverzeichnis. status: verified = URL am 20.12.2026 geöffnet bzw. per Suche bestätigt | domain = nur Haupt-Domain der Fachgesellschaft verlinkt | check = tiefer Link, vor Live-Schaltung erneut prüfen. Neue Quellen NUR aus Leitlinien/Fachgesellschaften/RKI/IQWiG/Herzstiftung ergänzen.",
+  "lastChecked": "2026-12-20",
+  "sources": [
+    {
+      "id": "esc-htn",
+      "badge": "ESC-Leitlinie Bluthochdruck 2024",
+      "org": "European Society of Cardiology (ESC)",
+      "title": "2024 ESC Guidelines for the management of elevated blood pressure and hypertension. McEvoy JW et al. Eur Heart J 2024;45:3912–4018.",
+      "url": "https://doi.org/10.1093/eurheartj/ehae178",
+      "status": "verified",
+      "group": "Leitlinien"
+    },
+    {
+      "id": "esc-aorta",
+      "badge": "ESC-Leitlinie Aortenerkrankungen 2024",
+      "org": "European Society of Cardiology (ESC)",
+      "title": "2024 ESC Guidelines for the management of peripheral arterial and aortic diseases. Mazzolai L et al. Eur Heart J 2024;45(36):3538–3700.",
+      "url": "https://doi.org/10.1093/eurheartj/ehae179",
+      "status": "verified",
+      "group": "Leitlinien"
+    },
+    {
+      "id": "acc-aha-aorta",
+      "badge": "ACC/AHA-Leitlinie Aorta 2022",
+      "org": "American College of Cardiology / American Heart Association",
+      "title": "2022 ACC/AHA Guideline for the Diagnosis and Management of Aortic Disease. Isselbacher EM et al. Circulation 2022 (PubMed 36322642).",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/36322642/",
+      "status": "verified",
+      "group": "Leitlinien"
+    },
+    {
+      "id": "esc-portal",
+      "badge": "ESC Leitlinien-Portal",
+      "org": "European Society of Cardiology (ESC)",
+      "title": "Übersicht der ESC Clinical Practice Guidelines (Haupt-Domain)",
+      "url": "https://www.escardio.org",
+      "status": "domain",
+      "group": "Leitlinien"
+    },
+    {
+      "id": "dgk",
+      "badge": "DGK Pocket-Leitlinien",
+      "org": "Deutsche Gesellschaft für Kardiologie (DGK)",
+      "title": "Deutschsprachige Pocket-Leitlinien der DGK (Übertragungen der ESC-Leitlinien)",
+      "url": "https://leitlinien.dgk.org",
+      "status": "domain",
+      "group": "Leitlinien"
+    },
+    {
+      "id": "dhl-messen",
+      "badge": "Deutsche Hochdruckliga: Richtig messen",
+      "org": "Deutsche Hochdruckliga e.V. DHL®",
+      "title": "Blutdruck richtig messen – Hinweise zur Heimblutdruckmessung, Manschette, Messgeräten und Dokumentation",
+      "url": "https://www.hochdruckliga.de/betroffene/blutdruckmessung",
+      "status": "verified",
+      "group": "Fachgesellschaften"
+    },
+    {
+      "id": "dhl-5schritte",
+      "badge": "DHL: Richtig messen in 5 Schritten (PDF)",
+      "org": "Deutsche Hochdruckliga e.V. DHL®",
+      "title": "Richtig Blutdruck messen in 5 Schritten (Patienten-Merkblatt, PDF)",
+      "url": "https://www.hochdruckliga.de/fileadmin/downloads/patienten/blutdruckpass/DHL-Richtig-Blutdruckmessen-in-5-Schritten.pdf",
+      "status": "verified",
+      "group": "Fachgesellschaften"
+    },
+    {
+      "id": "herzstiftung-messen",
+      "badge": "Deutsche Herzstiftung: Blutdruck messen",
+      "org": "Deutsche Herzstiftung e.V.",
+      "title": "Blutdruck messen: So bekommen Sie verlässliche Werte",
+      "url": "https://herzstiftung.de/ihre-herzgesundheit/gesund-bleiben/bluthochdruck/blutdruck-messen",
+      "status": "check",
+      "group": "Patienteninformation"
+    },
+    {
+      "id": "herzstiftung-messen-pdf",
+      "badge": "Herzstiftung: Kennen Sie Ihre Blutdruckwerte? (PDF)",
+      "org": "Deutsche Herzstiftung e.V.",
+      "title": "Rat & Hilfe: Kennen Sie Ihre Blutdruckwerte? – Blutdruck richtig messen (HERZ heute, PDF)",
+      "url": "https://herzstiftung.de/system/files/2020-05/HH0120-Rat-Hilfe-Blutdruck-richtig-messen.pdf",
+      "status": "verified",
+      "group": "Patienteninformation"
+    },
+    {
+      "id": "herzstiftung-infarkt",
+      "badge": "Deutsche Herzstiftung: Herzinfarkt",
+      "org": "Deutsche Herzstiftung e.V.",
+      "title": "Herzinfarkt – Informationen der Deutschen Herzstiftung",
+      "url": "https://herzstiftung.de/infos-zu-herzerkrankungen/herzinfarkt",
+      "status": "verified",
+      "group": "Patienteninformation"
+    },
+    {
+      "id": "herzstiftung",
+      "badge": "Deutsche Herzstiftung",
+      "org": "Deutsche Herzstiftung e.V.",
+      "title": "Deutsche Herzstiftung – Startseite (Haupt-Domain)",
+      "url": "https://herzstiftung.de",
+      "status": "domain",
+      "group": "Patienteninformation"
+    },
+    {
+      "id": "iqwig-htn",
+      "badge": "IQWiG: Bluthochdruck",
+      "org": "IQWiG – Gesundheitsinformation.de",
+      "title": "Bluthochdruck (Hypertonie) – Symptome, Ursachen, Behandlung",
+      "url": "https://www.gesundheitsinformation.de/bluthochdruck-hypertonie.html",
+      "status": "verified",
+      "group": "Patienteninformation"
+    },
+    {
+      "id": "iqwig-brustaorta",
+      "badge": "IQWiG: Brustaorten-Aneurysma",
+      "org": "IQWiG – Gesundheitsinformation.de",
+      "title": "Entscheidungshilfe: Brustaorten-Aneurysma – welche Behandlungsmöglichkeiten habe ich? (erstellt 15.01.2025)",
+      "url": "https://www.gesundheitsinformation.de/entscheidungshilfe-brustaorten-aneurysma-welche-behandlungsmoeglichkeiten-habe-ich.html",
+      "status": "verified",
+      "group": "Patienteninformation"
+    },
+    {
+      "id": "iqwig-bauchaorta",
+      "badge": "IQWiG: Bauchaorten-Aneurysma",
+      "org": "IQWiG – Gesundheitsinformation.de",
+      "title": "Aneurysma der Bauchschlagader (Bauchaorten-Aneurysma)",
+      "url": "https://www.gesundheitsinformation.de/aneurysma-der-bauchschlagader-bauchaorten-aneurysma.html",
+      "status": "verified",
+      "group": "Patienteninformation"
+    },
+    {
+      "id": "bmg-dissektion",
+      "badge": "gesund.bund.de (BMG/IQWiG): Aortendissektion",
+      "org": "Bundesministerium für Gesundheit – gesund.bund.de (in Zusammenarbeit mit dem IQWiG)",
+      "title": "Aortendissektion: Ursachen und Therapie (Stand 29.06.2021, laut Anbieter in Überarbeitung)",
+      "url": "https://gesund.bund.de/aortendissektion",
+      "status": "verified",
+      "group": "Patienteninformation"
+    },
+    {
+      "id": "aha",
+      "badge": "American Heart Association",
+      "org": "American Heart Association (AHA)",
+      "title": "American Heart Association – Patienteninformationen (Haupt-Domain, englisch)",
+      "url": "https://www.heart.org",
+      "status": "domain",
+      "group": "Fachgesellschaften"
+    },
+    {
+      "id": "rki",
+      "badge": "Robert Koch-Institut",
+      "org": "Robert Koch-Institut (RKI)",
+      "title": "Robert Koch-Institut – Gesundheitsberichterstattung (Haupt-Domain)",
+      "url": "https://www.rki.de",
+      "status": "domain",
+      "group": "Fachgesellschaften"
+    }
+  ]
+}

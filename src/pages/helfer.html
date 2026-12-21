@@ -1,0 +1,217 @@
+<!-- @meta {"title":"Blutdruck-Tagebuch & Arztgespräch-Checkliste","description":"Datenschutzfreundliches Blutdruck-Tagebuch mit Durchschnittsberechnung und Druckansicht sowie interaktive Checkliste für das Arztgespräch. Alle Daten bleiben lokal auf Ihrem Gerät.","nav":"helfer"} -->
+<!-- @include head -->
+<body>
+<!-- @include header -->
+
+<main id="main">
+  <header class="container-page pb-6 pt-12 no-print">
+    <p class="eyebrow">Interaktive Helfer · 100 % lokal &amp; privat</p>
+    <h1 class="mt-3 text-4xl font-semibold sm:text-5xl">Tagebuch &amp; Checkliste für Ihr Arztgespräch</h1>
+    <p class="lead mt-5 max-w-prose">Beide Werkzeuge speichern Ihre Eingaben <strong>ausschließlich in Ihrem Browser</strong> auf diesem Gerät. Es werden keine Daten an einen Server übertragen. Sie können alles jederzeit ausdrucken oder löschen.</p>
+    <div class="mt-6 flex flex-wrap gap-3">
+      <a class="btn-primary" href="#tagebuch">Blutdruck-Tagebuch</a>
+      <a class="btn-ghost" href="#checkliste">Arztgespräch-Checkliste</a>
+    </div>
+  </header>
+
+  <!-- ==================== 1. BLUTDRUCK-TAGEBUCH ==================== -->
+  <section id="tagebuch" aria-labelledby="h-tagebuch" class="container-page mt-10 scroll-mt-28">
+    <div class="print-only mb-6 border-b border-ink pb-3">
+      <h1 class="font-serif text-2xl font-bold">Blutdruck-Tagebuch für das Arztgespräch</h1>
+      <p class="mt-1 text-sm">Erstellt mit BlutdruckHelfer · Druckdatum: <span data-print-date></span></p>
+    </div>
+
+    <div class="flex flex-wrap items-end justify-between gap-4 no-print">
+      <div>
+        <p class="eyebrow">Werkzeug 1</p>
+        <h2 id="h-tagebuch" class="h-section mt-1">Blutdruck-Tagebuch &amp; Rechner</h2>
+      </div>
+      <div class="flex flex-wrap gap-2">
+        <button type="button" class="btn-primary" data-print="tagebuch">Für Arztgespräch drucken</button>
+        <button type="button" class="btn-ghost" id="bp-export-csv">Als CSV speichern</button>
+      </div>
+    </div>
+
+    <!-- Persönlicher Zielwert (optional) -->
+    <div class="card mt-6 bg-navy-50/60 p-5 sm:p-6">
+      <div class="flex flex-wrap items-end justify-between gap-4">
+        <div class="max-w-prose">
+          <h3 class="text-xl font-semibold">Mein ärztlich vereinbarter Zielwert (optional)</h3>
+          <p class="mt-1 text-base text-ink-soft no-print">Tragen Sie hier den Zielwert ein, den Ihre Ärztin oder Ihr Arzt für Ihre Heimmessung festgelegt hat. Er erscheint auch auf dem Ausdruck.</p>
+        </div>
+        <form id="bp-target-form" class="no-print flex flex-wrap items-end gap-3" novalidate>
+          <div class="field w-28">
+            <label for="target-sys" class="text-sm">Systole</label>
+            <input id="target-sys" type="number" inputmode="numeric" min="80" max="200" placeholder="z. B. 125">
+          </div>
+          <div class="field w-28">
+            <label for="target-dia" class="text-sm">Diastole</label>
+            <input id="target-dia" type="number" inputmode="numeric" min="50" max="130" placeholder="z. B. 80">
+          </div>
+          <button type="submit" class="btn-sage">Speichern</button>
+        </form>
+      </div>
+      <p id="bp-target-display" class="mt-3 text-base font-bold text-navy" aria-live="polite"></p>
+    </div>
+
+    <!-- Eingabeformular -->
+    <form id="bp-form" class="card no-print mt-6 p-6 sm:p-8" novalidate>
+      <h3 class="text-2xl font-semibold">Neue Messung eintragen</h3>
+      <p class="mt-1 text-base text-ink-soft">Tipp: Vor dem Messen 5 Minuten ruhig sitzen. Bei Doppelmessung können Sie beide Werte eintragen oder den zweiten bzw. den Mittelwert notieren. <a class="link" href="blutdruck.html#anleitung">Mess-Anleitung ansehen</a></p>
+
+      <div class="mt-6 grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
+        <div class="field">
+          <label for="bp-date">Datum</label>
+          <input id="bp-date" name="date" type="date" required>
+        </div>
+        <div class="field">
+          <label for="bp-time">Uhrzeit</label>
+          <input id="bp-time" name="time" type="time" required>
+        </div>
+        <div class="field">
+          <label for="bp-period">Tageszeit</label>
+          <select id="bp-period" name="period">
+            <option value="morgens">Morgens (vor Medikamenten)</option>
+            <option value="abends">Abends</option>
+            <option value="sonstige">Sonstige Zeit</option>
+          </select>
+        </div>
+        <div class="field">
+          <label for="bp-sys">Oberer Wert – [[term:systole|Systole]] (mmHg)</label>
+          <input id="bp-sys" name="sys" type="number" inputmode="numeric" min="60" max="280" required placeholder="z. B. 126">
+        </div>
+        <div class="field">
+          <label for="bp-dia">Unterer Wert – [[term:diastole|Diastole]] (mmHg)</label>
+          <input id="bp-dia" name="dia" type="number" inputmode="numeric" min="35" max="180" required placeholder="z. B. 78">
+        </div>
+        <div class="field">
+          <label for="bp-pulse">Puls (Schläge/Min., optional)</label>
+          <input id="bp-pulse" name="pulse" type="number" inputmode="numeric" min="30" max="220" placeholder="z. B. 64">
+        </div>
+      </div>
+
+      <div class="field mt-5">
+        <label for="bp-note">Notiz (optional)</label>
+        <input id="bp-note" name="note" type="text" maxlength="140" placeholder="z. B. nach 5 Min. Ruhe, linker Arm, Medikament eingenommen">
+      </div>
+
+      <div id="bp-feedback" class="mt-4 text-base font-bold" role="status" aria-live="polite"></div>
+
+      <div class="mt-6 flex flex-wrap items-center gap-4">
+        <button type="submit" class="btn-primary">Messung speichern</button>
+        <span class="text-sm text-ink-soft">Wird nur lokal im Browser gespeichert.</span>
+      </div>
+    </form>
+
+    <!-- Auswertung / Rechner -->
+    <div class="mt-8">
+      <div class="flex flex-wrap items-center justify-between gap-4">
+        <h3 class="text-2xl font-semibold">Ihre Durchschnittswerte</h3>
+        <div class="no-print flex flex-wrap gap-2" role="group" aria-label="Zeitraum filtern">
+          <button type="button" class="btn-ghost min-h-[40px] px-3 py-1.5 text-base" data-bp-range="7" aria-pressed="true">Letzte 7 Tage</button>
+          <button type="button" class="btn-ghost min-h-[40px] px-3 py-1.5 text-base" data-bp-range="30" aria-pressed="false">Letzte 30 Tage</button>
+          <button type="button" class="btn-ghost min-h-[40px] px-3 py-1.5 text-base" data-bp-range="all" aria-pressed="false">Alle</button>
+        </div>
+      </div>
+
+      <div class="mt-4 grid gap-4 sm:grid-cols-2 lg:grid-cols-4" aria-live="polite">
+        <div class="card p-5">
+          <p class="text-sm font-bold uppercase tracking-wide text-ink-soft">Gesamt-Durchschnitt</p>
+          <p id="stat-all" class="mt-2 font-serif text-3xl font-semibold text-navy">– / – <span class="text-base font-sans font-normal text-ink-soft">mmHg</span></p>
+          <p id="stat-count" class="mt-1 text-sm text-ink-soft">0 Messungen</p>
+        </div>
+        <div class="card p-5">
+          <p class="text-sm font-bold uppercase tracking-wide text-ink-soft">Morgens (Ø)</p>
+          <p id="stat-morning" class="mt-2 font-serif text-3xl font-semibold text-navy">– / –</p>
+          <p id="stat-morning-n" class="mt-1 text-sm text-ink-soft">0 Messungen</p>
+        </div>
+        <div class="card p-5">
+          <p class="text-sm font-bold uppercase tracking-wide text-ink-soft">Abends (Ø)</p>
+          <p id="stat-evening" class="mt-2 font-serif text-3xl font-semibold text-navy">– / –</p>
+          <p id="stat-evening-n" class="mt-1 text-sm text-ink-soft">0 Messungen</p>
+        </div>
+        <div class="card p-5">
+          <p class="text-sm font-bold uppercase tracking-wide text-ink-soft">Puls (Ø)</p>
+          <p id="stat-pulse" class="mt-2 font-serif text-3xl font-semibold text-navy">– <span class="text-base font-sans font-normal text-ink-soft">/Min.</span></p>
+          <p class="mt-1 text-sm text-ink-soft">über erfasste Werte</p>
+        </div>
+      </div>
+
+      <p class="mt-4 text-base text-ink-soft">Die Auswertung ersetzt keine ärztliche Beurteilung. Bringen Sie den Ausdruck zum nächsten Termin mit. [[src:dhl-messen,esc-htn]]</p>
+    </div>
+
+    <!-- Tabelle der Messwerte -->
+    <div class="card mt-6 overflow-x-auto p-4 sm:p-6">
+      <div class="mb-4 flex flex-wrap items-center justify-between gap-3">
+        <h3 class="text-xl font-semibold">Gespeicherte Messwerte</h3>
+        <button type="button" id="bp-clear-all" class="no-print text-sm font-bold text-coral-700 underline underline-offset-4 hover:text-coral">Alle Einträge löschen</button>
+      </div>
+      <table class="w-full text-left text-base">
+        <thead>
+          <tr class="border-b-2 border-cream-200 text-sm uppercase tracking-wide text-ink-soft">
+            <th class="py-2 pr-3">Datum &amp; Zeit</th>
+            <th class="py-2 pr-3">Tageszeit</th>
+            <th class="py-2 pr-3">Blutdruck (mmHg)</th>
+            <th class="py-2 pr-3">Puls</th>
+            <th class="py-2 pr-3">Notiz</th>
+            <th class="no-print py-2 text-right">Aktion</th>
+          </tr>
+        </thead>
+        <tbody id="bp-tbody">
+          <tr><td colspan="6" class="py-6 text-center text-ink-soft">Noch keine Messwerte eingetragen.</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <!-- ==================== 2. ARZTGESPRÄCH-CHECKLISTE ==================== -->
+  <section id="checkliste" aria-labelledby="h-checkliste" class="container-page mt-20 scroll-mt-28">
+    <div class="print-only mb-6 border-b border-ink pb-3">
+      <h1 class="font-serif text-2xl font-bold">Meine Fragen für das Arztgespräch</h1>
+      <p class="mt-1 text-sm">Erstellt mit BlutdruckHelfer · Druckdatum: <span data-print-date></span></p>
+    </div>
+
+    <div class="grid gap-10 lg:grid-cols-[1.15fr_0.85fr] lg:items-start">
+      <div>
+        <p class="eyebrow">Werkzeug 2</p>
+        <h2 id="h-checkliste" class="h-section mt-1">Arztgespräch-Checkliste</h2>
+        <p class="lead mt-4">Im Sprechzimmer vergisst man leicht eine wichtige Frage. Haken Sie an, was Sie beim nächsten Termin ansprechen möchten, ergänzen Sie eigene Punkte und drucken Sie Ihre Liste aus.</p>
+        <div class="no-print mt-6 flex flex-wrap items-center gap-3">
+          <button type="button" class="btn-primary" data-print="checkliste">Checkliste drucken</button>
+          <button type="button" class="btn-ghost" id="cl-reset">Auswahl zurücksetzen</button>
+          <span id="cl-counter" class="text-base font-bold text-sage-700" aria-live="polite"></span>
+        </div>
+      </div>
+
+      <figure class="fig no-print">
+        <picture>
+          <source srcset="assets/img/arztgespraech.webp" type="image/webp">
+          <img src="assets/img/arztgespraech.jpg" width="1152" height="864" class="w-full" loading="lazy" alt="Warme Illustration: Eine ältere Patientin und ein Angehöriger sitzen in einem hellen Sprechzimmer gegenüber einer freundlichen Ärztin. Die Patientin hält eine ausgedruckte Checkliste in der Hand.">
+        </picture>
+        <figcaption>Gut vorbereitet ins Gespräch: Eine mitgebrachte Fragenliste – gern zusammen mit einer Vertrauensperson – schafft Ruhe und Klarheit.</figcaption>
+      </figure>
+    </div>
+
+    <!-- Fragen-Gruppen (gerendert + gespeichert via helfer.js) -->
+    <div id="cl-groups" class="mt-10 grid gap-6 lg:grid-cols-2"></div>
+
+    <!-- Eigene Frage hinzufügen -->
+    <form id="cl-add-form" class="card no-print mt-6 p-6" novalidate>
+      <h3 class="text-xl font-semibold">Eigene Frage hinzufügen</h3>
+      <div class="mt-4 flex flex-col gap-3 sm:flex-row">
+        <div class="field flex-1">
+          <label for="cl-custom-input" class="sr-only">Ihre eigene Frage</label>
+          <input id="cl-custom-input" type="text" maxlength="200" placeholder="z. B. Darf ich im Urlaub in die Berge oder fliegen?">
+        </div>
+        <button type="submit" class="btn-sage shrink-0">Hinzufügen</button>
+      </div>
+    </form>
+
+    <div class="mt-4">[[src:iqwig-brustaorta,dhl-messen,esc-aorta]]</div>
+  </section>
+</main>
+
+<!-- @include footer -->
+<script src="assets/js/helfer.js" defer></script>
+</body>
+</html>

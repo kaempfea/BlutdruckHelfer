@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 470" font-family="Atkinson Hyperlegible, Segoe UI, Roboto, Helvetica, Arial, sans-serif">
+  <title>Herzwand-Aneurysma und Aortenaneurysma im Vergleich (schematisch)</title>
+  <rect width="820" height="470" fill="#FAF9F6"/>
+  <rect x="16" y="16" width="380" height="410" rx="22" fill="#FFFFFF" stroke="#E9E5DC"/>
+  <rect x="424" y="16" width="380" height="410" rx="22" fill="#FFFFFF" stroke="#E9E5DC"/>
+
+  <!-- Panel A: Herzwand-Aneurysma -->
+  <text x="206" y="52" text-anchor="middle" font-size="21" font-weight="700" fill="#1E3A5F">Herzwand-Aneurysma</text>
+  <text x="206" y="76" text-anchor="middle" font-size="15" fill="#4A5664">Aussackung der Herzkammerwand</text>
+  <!-- Herzumriss -->
+  <path d="M196 112 C168 82 96 92 100 168 C104 236 160 292 204 352 C244 300 306 244 304 170 C302 96 228 84 196 112 Z" fill="#9FB4CD"/>
+  <!-- Ausbuchtung an der Herzspitze (Narbe) -->
+  <path d="M182 330 C176 392 268 404 262 324 Z" fill="#9FB4CD"/>
+  <!-- linke Herzkammer (Innenraum) inkl. Aussackung -->
+  <path d="M232 158 C276 168 284 236 252 300 C262 360 196 372 196 322 C200 300 214 270 212 238 C210 200 214 172 232 158 Z" fill="#FBEFEC"/>
+  <path d="M184 334 C180 386 262 396 258 326" fill="none" stroke="#8A5A00" stroke-width="4" stroke-dasharray="7 6" stroke-linecap="round"/>
+  <path d="M120 150 C142 140 164 150 170 176 C176 210 160 236 136 236 C118 232 112 190 120 150 Z" fill="#DCE5EF"/>
+  <!-- Beschriftungen -->
+  <g font-size="15" fill="#22303F">
+    <path d="M272 200 H330" stroke="#4A5664" stroke-width="1.5"/>
+    <text x="334" y="196">linke</text><text x="334" y="214">Herzkammer</text>
+    <path d="M262 368 L310 392" stroke="#4A5664" stroke-width="1.5"/>
+    <text x="226" y="412" font-weight="700" fill="#6E4700">dünne Narbe wölbt sich aus</text>
+  </g>
+  <text x="206" y="446" text-anchor="middle" font-size="14" fill="#4A5664">meist Folge eines größeren Herzinfarkts</text>
+
+  <!-- Panel B: Aortenaneurysma -->
+  <text x="614" y="52" text-anchor="middle" font-size="21" font-weight="700" fill="#1E3A5F">Aortenaneurysma</text>
+  <text x="614" y="76" text-anchor="middle" font-size="15" fill="#4A5664">Erweiterung der Hauptschlagader</text>
+  <!-- kleines Herz -->
+  <path d="M548 356 C534 340 494 344 496 384 C498 414 528 430 556 452 C584 430 614 414 614 384 C614 344 574 340 560 356 Z" fill="#9FB4CD" transform="translate(-12 -40)"/>
+  <!-- Aorta (Wand außen, Lumen innen) -->
+  <path d="M552 330 V180 C552 104 690 104 690 180 V420" fill="none" stroke="#7C97B8" stroke-width="38" stroke-linecap="butt"/>
+  <path d="M552 330 V180 C552 104 690 104 690 180 V420" fill="none" stroke="#FBEFEC" stroke-width="26"/>
+  <!-- Erweiterung der Aorta ascendens -->
+  <ellipse cx="552" cy="246" rx="44" ry="62" fill="#7C97B8"/>
+  <ellipse cx="552" cy="246" rx="34" ry="52" fill="#FBEFEC"/>
+  <g font-size="15" fill="#22303F">
+    <path d="M500 246 H462" stroke="#4A5664" stroke-width="1.5"/>
+    <text x="440" y="214" font-weight="700" fill="#1E3A5F">Aorta</text>
+    <text x="440" y="232" font-weight="700" fill="#1E3A5F">ascendens</text>
+    <text x="440" y="270">erweitert</text>
+    <text x="580" y="96">Aortenbogen</text>
+    <path d="M712 300 H736" stroke="#4A5664" stroke-width="1.5"/>
+    <text x="704" y="330">absteigende</text><text x="704" y="348">Aorta</text>
+    <text x="530" y="380" fill="#1E3A5F">Herz</text>
+  </g>
+  <text x="614" y="446" text-anchor="middle" font-size="14" fill="#4A5664">hier: im Brustkorb, herznah (thorakal)</text>
+  <text x="410" y="462" text-anchor="middle" font-size="13" fill="#4A5664">Schematische Darstellung, nicht maßstabsgetreu.</text>
+</svg>

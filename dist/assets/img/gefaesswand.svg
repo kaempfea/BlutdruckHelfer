@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 420" font-family="Atkinson Hyperlegible, Segoe UI, Roboto, Helvetica, Arial, sans-serif">
+  <title>Gefäßwand bei normalem und bei hohem Druck (schematisch)</title>
+  <defs>
+    <marker id="aS" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#3B6347"/></marker>
+    <marker id="aA" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#8A5A00"/></marker>
+  </defs>
+  <rect width="820" height="420" fill="#FAF9F6"/>
+  <rect x="16" y="16" width="380" height="330" rx="22" fill="#EFF5F0"/>
+  <rect x="424" y="16" width="380" height="330" rx="22" fill="#FFF8E6"/>
+
+  <!-- Panel A: normaler Druck -->
+  <text x="206" y="52" text-anchor="middle" font-size="21" font-weight="700" fill="#1E3A5F">Gut eingestellter Blutdruck</text>
+  <circle cx="206" cy="195" r="92" fill="#7C97B8"/>
+  <circle cx="206" cy="195" r="66" fill="#FBEFEC"/>
+  <g stroke="#3B6347" stroke-width="4" marker-end="url(#aS)" fill="none" stroke-linecap="round">
+    <path d="M206 160v-22"/><path d="M206 230v22"/><path d="M171 195h-22"/><path d="M241 195h22"/>
+  </g>
+  <text x="206" y="201" text-anchor="middle" font-size="16" fill="#22303F">Blut</text>
+  <text x="206" y="318" text-anchor="middle" font-size="17" fill="#22303F">Normale Weite · kräftige Wand</text>
+  <text x="206" y="340" text-anchor="middle" font-size="17" font-weight="700" fill="#3B6347">→ geringere Wandspannung</text>
+
+  <!-- Panel B: hoher Druck + erweitertes Gefäß -->
+  <text x="614" y="52" text-anchor="middle" font-size="21" font-weight="700" fill="#1E3A5F">Hoher Druck in erweitertem Gefäß</text>
+  <circle cx="614" cy="195" r="118" fill="#7C97B8"/>
+  <circle cx="614" cy="195" r="104" fill="#FBEFEC"/>
+  <g stroke="#8A5A00" stroke-width="5" marker-end="url(#aA)" fill="none" stroke-linecap="round">
+    <path d="M614 140v-44"/><path d="M614 250v44"/><path d="M559 195h-44"/><path d="M669 195h44"/>
+    <path d="M575 156l-30-30"/><path d="M653 156l30-30"/><path d="M575 234l-30 30"/><path d="M653 234l30 30"/>
+  </g>
+  <text x="614" y="201" text-anchor="middle" font-size="16" fill="#22303F">Blut</text>
+  <text x="614" y="334" text-anchor="middle" font-size="17" fill="#22303F">Größere Weite · dünnere Wand</text>
+
+  <!-- Legende -->
+  <text x="410" y="380" text-anchor="middle" font-size="18" fill="#1E3A5F"><tspan font-weight="700">Vereinfachtes Prinzip (Gesetz von Laplace):</tspan> Wandspannung ≈ Druck × Radius ÷ Wanddicke</text>
+  <text x="410" y="406" text-anchor="middle" font-size="14" fill="#4A5664">Schematische Darstellung, nicht maßstabsgetreu.</text>
+</svg>

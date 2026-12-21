@@ -1,0 +1,242 @@
+
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Grundlagenwissen: Aneurysma &amp; Blutdruck · BlutdruckHelfer</title>
+  <meta name="description" content="Herzwand-Aneurysma oder Aortenaneurysma? Verständlich erklärt, mit Grafiken – und warum ein gut eingestellter Blutdruck die Gefäßwand entlastet.">
+  <meta name="theme-color" content="#FAF9F6">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <!-- DSGVO: keine externen Skripte, Schriften, Tracker oder CDNs. Alles wird lokal ausgeliefert. -->
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; style-src 'self'; script-src 'self'; font-src 'self'; connect-src 'none'; frame-src 'none'; object-src 'none'; base-uri 'self'; form-action 'none'">
+  <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="assets/fonts/atkinson-400.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="assets/site.css">
+  <script src="assets/js/fontsize-init.js"></script>
+</head>
+
+<body>
+<a href="#main" class="skip-link sr-only focus:not-sr-only focus:fixed focus:left-4 focus:top-4 focus:z-[100] focus:rounded-xl focus:bg-navy focus:px-5 focus:py-3 focus:font-bold focus:text-white">Zum Inhalt springen</a>
+
+<header role="banner" class="sticky top-0 z-50 border-b border-cream-200 bg-cream/95 backdrop-blur supports-[backdrop-filter]:bg-cream/85">
+  <div class="container-page flex items-center gap-3 py-3">
+    <a href="index.html" class="mr-auto flex items-center gap-2.5 rounded-lg py-1 font-serif text-xl font-semibold text-navy" aria-label="BlutdruckHelfer – zur Startseite">
+      <svg aria-hidden="true" viewBox="0 0 32 32" class="h-9 w-9"><rect width="32" height="32" rx="9" fill="#4A7C59"/><path d="M16 24s-7-4.3-7-9.4A3.9 3.9 0 0 1 16 12a3.9 3.9 0 0 1 7 2.6C23 19.7 16 24 16 24z" fill="#FAF9F6"/><path d="M8 17h4l1.5-2.5 2 4 1.5-2.5H24" fill="none" stroke="#1E3A5F" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      <span>Blutdruck<span class="text-sage-700">Helfer</span></span>
+    </a>
+
+    <nav aria-label="Hauptnavigation" class="hidden lg:block">
+      <ul class="flex items-center gap-0.5" role="list">
+        <li><a class="nav-link" data-nav="start" href="index.html">Start</a></li>
+        <li><a class="nav-link" data-nav="grundlagen" aria-current="page" href="grundlagen.html">Grundlagen</a></li>
+        <li><a class="nav-link" data-nav="blutdruck" href="blutdruck.html">Blutdruck</a></li>
+        <li><a class="nav-link" data-nav="alltag" href="alltag.html">Alltag &amp; Sport</a></li>
+        <li><a class="nav-link" data-nav="helfer" href="helfer.html">Helfer</a></li>
+        <li><a class="nav-link" data-nav="glossar" href="glossar.html">Glossar</a></li>
+      </ul>
+    </nav>
+
+    <div class="no-print hidden items-center rounded-xl border border-cream-200 bg-white sm:flex" role="group" aria-label="Schriftgröße">
+      <button type="button" class="h-11 w-10 rounded-l-xl font-bold text-navy hover:bg-navy-50" data-fs-step="-1" aria-label="Schrift verkleinern">A−</button>
+      <button type="button" class="h-11 w-10 rounded-r-xl text-lg font-bold text-navy hover:bg-navy-50" data-fs-step="1" aria-label="Schrift vergrößern">A+</button>
+    </div>
+
+    <a href="notfall.html" class="btn min-h-[44px] whitespace-nowrap bg-coral-700 px-3.5 py-2 text-base text-white hover:bg-[#8a301e]" data-nav="notfall" aria-label="Notfall-Warnzeichen – Notruf 112">
+      <svg aria-hidden="true" viewBox="0 0 24 24" class="h-5 w-5 shrink-0" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg>
+      <span>Notfall · 112</span>
+    </a>
+
+    <button type="button" class="no-print inline-flex h-11 w-11 items-center justify-center rounded-xl border border-cream-200 bg-white text-navy lg:hidden" aria-expanded="false" aria-controls="mobile-nav" data-menu-toggle>
+      <span class="sr-only">Menü öffnen</span>
+      <svg aria-hidden="true" viewBox="0 0 24 24" class="h-6 w-6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+    </button>
+  </div>
+
+  <nav id="mobile-nav" aria-label="Hauptnavigation (mobil)" class="hidden border-t border-cream-200 bg-cream lg:hidden">
+    <ul class="container-page grid gap-1 py-3" role="list">
+      <li><a class="nav-link w-full" data-nav="start" href="index.html">Start</a></li>
+      <li><a class="nav-link w-full" data-nav="grundlagen" aria-current="page" href="grundlagen.html">Grundlagen</a></li>
+      <li><a class="nav-link w-full" data-nav="blutdruck" href="blutdruck.html">Blutdruck messen</a></li>
+      <li><a class="nav-link w-full" data-nav="alltag" href="alltag.html">Alltag &amp; Bewegung</a></li>
+      <li><a class="nav-link w-full" data-nav="helfer" href="helfer.html">Tagebuch &amp; Checkliste</a></li>
+      <li><a class="nav-link w-full" data-nav="glossar" href="glossar.html">Glossar &amp; Quellen</a></li>
+      <li class="mt-2 flex gap-2" role="group" aria-label="Schriftgröße">
+        <button type="button" class="btn-ghost flex-1" data-fs-step="-1">Schrift A−</button>
+        <button type="button" class="btn-ghost flex-1" data-fs-step="1">Schrift A+</button>
+      </li>
+    </ul>
+  </nav>
+</header>
+
+
+<main id="main">
+  <header class="container-page pb-6 pt-12">
+    <p class="eyebrow">Medizinisches Grundlagenwissen</p>
+    <h1 class="mt-3 text-4xl font-semibold sm:text-5xl">Was im Körper passiert – verständlich erklärt</h1>
+    <p class="lead mt-5 max-w-prose">Wer versteht, was ein Aneurysma ist und warum der Blutdruck dabei so wichtig ist, kann Behandlungsschritte besser nachvollziehen. Nehmen Sie sich Zeit – Sie müssen nicht alles auf einmal lesen.</p>
+    <nav aria-label="Auf dieser Seite" class="mt-8">
+      <p class="text-sm font-bold uppercase tracking-wide text-ink-soft">Auf dieser Seite</p>
+      <ul class="mt-3 flex flex-wrap gap-2" role="list">
+        <li><a class="btn-ghost min-h-[44px] py-2 text-base" href="#was-ist">Was ist ein Aneurysma?</a></li>
+        <li><a class="btn-ghost min-h-[44px] py-2 text-base" href="#zwei-arten">Herzwand oder Aorta?</a></li>
+        <li><a class="btn-ghost min-h-[44px] py-2 text-base" href="#warum-blutdruck">Warum der Blutdruck zählt</a></li>
+        <li><a class="btn-ghost min-h-[44px] py-2 text-base" href="#blutdruck-verstehen">Blutdruckwerte lesen</a></li>
+        <li><a class="btn-ghost min-h-[44px] py-2 text-base" href="#kontrollen">Kontrollen &amp; Entscheidungen</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- 1 -->
+  <section id="was-ist" aria-labelledby="h-was-ist" class="container-page mt-12">
+    <div class="prose-c">
+      <h2 id="h-was-ist" class="h-section">Was ist ein Aneurysma?</h2>
+      <p class="mt-5">Ein <span class="term"><button type="button" class="term-btn" aria-expanded="false" aria-controls="tt-7" aria-describedby="tt-7">Aneurysma<span class="term-i" aria-hidden="true">ⓘ</span></button><span class="term-pop" id="tt-7"><strong>Aneurysma:</strong> Eine dauerhafte, krankhafte Ausweitung oder Aussackung eines Blutgefäßes oder der Herzwand – ähnlich einer Stelle, an der ein Fahrradschlauch sich nach außen wölbt. <a class="term-more" href="glossar.html#g-aneurysma">Im Glossar ansehen</a></span></span> ist eine dauerhafte Ausweitung an einer Stelle eines Blutgefäßes oder der Herzwand. Stellen Sie sich einen Fahrradschlauch vor, der sich an einer schwächeren Stelle etwas nach außen wölbt.</p>
+      <p>Viele Aneurysmen verursachen lange keine Beschwerden. Sie werden oft zufällig entdeckt, zum Beispiel bei einer Ultraschalluntersuchung. Eine einmal entstandene Ausweitung bildet sich in der Regel nicht von selbst zurück. Deshalb geht es in der Behandlung vor allem darum, die Wand zu entlasten und die Stelle regelmäßig zu kontrollieren.</p>
+      <span class="src-row"><a class="src-badge" href="https://www.gesundheitsinformation.de/aneurysma-der-bauchschlagader-bauchaorten-aneurysma.html" target="_blank" rel="noopener noreferrer" title="IQWiG – Gesundheitsinformation.de – Aneurysma der Bauchschlagader (Bauchaorten-Aneurysma)"><svg aria-hidden="true" viewBox="0 0 20 20" class="h-3.5 w-3.5 shrink-0" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 10h9M9 5l5 5-5 5"/></svg><span>Quelle: IQWiG: Bauchaorten-Aneurysma&nbsp;↗</span><span class="sr-only"> (externer Link, öffnet in neuem Tab)</span></a><a class="src-badge" href="https://www.gesundheitsinformation.de/entscheidungshilfe-brustaorten-aneurysma-welche-behandlungsmoeglichkeiten-habe-ich.html" target="_blank" rel="noopener noreferrer" title="IQWiG – Gesundheitsinformation.de – Entscheidungshilfe: Brustaorten-Aneurysma – welche Behandlungsmöglichkeiten habe ich? (erstellt 15.01.2025)"><svg aria-hidden="true" viewBox="0 0 20 20" class="h-3.5 w-3.5 shrink-0" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 10h9M9 5l5 5-5 5"/></svg><span>Quelle: IQWiG: Brustaorten-Aneurysma&nbsp;↗</span><span class="sr-only"> (externer Link, öffnet in neuem Tab)</span></a><a class="src-badge" href="https://doi.org/10.1093/eurheartj/ehae179" target="_blank" rel="noopener noreferrer" title="European Society of Cardiology (ESC) – 2024 ESC Guidelines for the management of peripheral arterial and aortic diseases. Mazzolai L et al. Eur Heart J 2024;45(36):3538–3700."><svg aria-hidden="true" viewBox="0 0 20 20" class="h-3.5 w-3.5 shrink-0" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 10h9M9 5l5 5-5 5"/></svg><span>Quelle: ESC-Leitlinie Aortenerkrankungen 2024&nbsp;↗</span><span class="sr-only"> (externer Link, öffnet in neuem Tab)</span></a></span>
+      <span class="review-flag" role="note"><svg aria-hidden="true" viewBox="0 0 20 20" class="h-4 w-4 shrink-0" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M10 2v6m0 4h.01M3 17h14L10 3 3 17z"/></svg><span><strong>Ärztliche Freigabe erforderlich:</strong> Aussage „bildet sich in der Regel nicht zurück“ stammt aus der IQWiG-Information zum Bauchaorten-Aneurysma – Übertragbarkeit auf thorakale und Herzwand-Aneurysmen bestätigen.</span></span>
+    </div>
+  </section>
+
+  <!-- 2 -->
+  <section id="zwei-arten" aria-labelledby="h-zwei-arten" class="container-page mt-20">
+    <div class="prose-c">
+      <h2 id="h-zwei-arten" class="h-section">Zwei Arten, die oft verwechselt werden</h2>
+      <p class="mt-5">„Herz-Aneurysma“ kann zweierlei bedeuten. Für Ihre Behandlung ist es wichtig zu wissen, welche Form bei Ihnen vorliegt. Fragen Sie im Zweifel direkt nach.</p>
+    </div>
+
+    <figure class="fig mt-8">
+      <img src="assets/img/aneurysma-arten.svg" width="820" height="470" class="w-full bg-cream" loading="lazy" alt="Schematische Grafik mit zwei Feldern. Links: ein Herz, bei dem sich an der Spitze der linken Herzkammer eine dünne, gestrichelt markierte Narbe nach außen wölbt (Herzwand-Aneurysma). Rechts: die Hauptschlagader, die vom Herzen aufsteigt, einen Bogen macht und absteigt; der aufsteigende Teil (Aorta ascendens) ist deutlich erweitert (Aortenaneurysma).">
+      <figcaption><strong class="text-navy">Abbildung 1:</strong> Links eine Aussackung der Herzkammerwand, rechts eine Erweiterung der herznahen Hauptschlagader. Schematisch, nicht maßstabsgetreu.</figcaption>
+    </figure>
+
+    <div class="mt-8 grid gap-6 lg:grid-cols-2">
+      <article class="card p-6 sm:p-8" aria-labelledby="h-herzwand">
+        <p class="eyebrow">Herzmuskel</p>
+        <h3 id="h-herzwand" class="mt-2 text-2xl font-semibold">Herzwand-Aneurysma</h3>
+        <p class="mt-4">Ein <span class="term"><button type="button" class="term-btn" aria-expanded="false" aria-controls="tt-8" aria-describedby="tt-8">Herzwand-Aneurysma<span class="term-i" aria-hidden="true">ⓘ</span></button><span class="term-pop" id="tt-8"><strong>Herzwand- bzw. Ventrikelaneurysma:</strong> Eine Aussackung in der Wand einer Herzkammer (Ventrikel). Sie entsteht meist dort, wo nach einem Herzinfarkt Herzmuskel durch eine dünne Narbe ersetzt wurde. <a class="term-more" href="glossar.html#g-ventrikelaneurysma">Im Glossar ansehen</a></span></span> ist eine Aussackung in der Wand einer <span class="term"><button type="button" class="term-btn" aria-expanded="false" aria-controls="tt-9" aria-describedby="tt-9">Herzkammer<span class="term-i" aria-hidden="true">ⓘ</span></button><span class="term-pop" id="tt-9"><strong>Ventrikel (Herzkammer):</strong> Eine der beiden großen Pumpkammern des Herzens. Die linke Herzkammer pumpt das Blut in die Aorta. <a class="term-more" href="glossar.html#g-ventrikel">Im Glossar ansehen</a></span></span>. Es entsteht meist nach einem größeren <span class="term"><button type="button" class="term-btn" aria-expanded="false" aria-controls="tt-10" aria-describedby="tt-10">Herzinfarkt<span class="term-i" aria-hidden="true">ⓘ</span></button><span class="term-pop" id="tt-10"><strong>Herzinfarkt (Myokardinfarkt):</strong> Ein Herzkranzgefäß verschließt sich, sodass ein Teil des Herzmuskels nicht mehr genug Sauerstoff bekommt. Ohne schnelle Behandlung besteht Lebensgefahr. <a class="term-more" href="glossar.html#g-myokardinfarkt">Im Glossar ansehen</a></span></span>: Abgestorbener Herzmuskel wird durch eine dünne Narbe ersetzt. Diese Narbe pumpt nicht mit und kann sich nach außen wölben.</p>
+        <p class="mt-4">Die Behandlung richtet sich vor allem nach der Herzfunktion und wird von Ihrem kardiologischen Team individuell geplant.</p>
+        <span class="src-row"><a class="src-badge" href="https://herzstiftung.de/infos-zu-herzerkrankungen/herzinfarkt" target="_blank" rel="noopener noreferrer" title="Deutsche Herzstiftung e.V. – Herzinfarkt – Informationen der Deutschen Herzstiftung"><svg aria-hidden="true" viewBox="0 0 20 20" class="h-3.5 w-3.5 shrink-0" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 10h9M9 5l5 5-5 5"/></svg><span>Quelle: Deutsche Herzstiftung: Herzinfarkt&nbsp;↗</span><span class="sr-only"> (externer Link, öffnet in neuem Tab)</span></a></span>
+        <p class="mt-3"><span class="placeholder">[PLATZHALTER: Verifizierte Leitlinien-Quelle (z. B. ESC/DGK) zum linksventrikulären Aneurysma &amp; echte URL einfügen]</span></p>
+        <span class="review-flag" role="note"><svg aria-hidden="true" viewBox="0 0 20 20" class="h-4 w-4 shrink-0" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M10 2v6m0 4h.01M3 17h14L10 3 3 17z"/></svg><span><strong>Ärztliche Freigabe erforderlich:</strong> Abschnitt Herzwand-Aneurysma inhaltlich prüfen und Leitlinienquelle ergänzen.</span></span>
+      </article>
+
+      <article class="card p-6 sm:p-8" aria-labelledby="h-aorta">
+        <p class="eyebrow">Hauptschlagader</p>
+        <h3 id="h-aorta" class="mt-2 text-2xl font-semibold">Aortenaneurysma</h3>
+        <p class="mt-4">Die <span class="term"><button type="button" class="term-btn" aria-expanded="false" aria-controls="tt-11" aria-describedby="tt-11">Aorta<span class="term-i" aria-hidden="true">ⓘ</span></button><span class="term-pop" id="tt-11"><strong>Aorta (Hauptschlagader):</strong> Das größte Blutgefäß des Körpers. Sie beginnt an der linken Herzkammer, macht einen Bogen und zieht dann durch Brust und Bauch nach unten – ungefähr in der Form eines Spazierstocks. <a class="term-more" href="glossar.html#g-aorta">Im Glossar ansehen</a></span></span> ist das größte Blutgefäß des Körpers. Bei einem <span class="term"><button type="button" class="term-btn" aria-expanded="false" aria-controls="tt-12" aria-describedby="tt-12">thorakalen<span class="term-i" aria-hidden="true">ⓘ</span></button><span class="term-pop" id="tt-12"><strong>Thorakal:</strong> Den Brustkorb betreffend. Ein thorakales Aortenaneurysma ist eine Erweiterung der Hauptschlagader im Brustkorb (Brustaorta). <a class="term-more" href="glossar.html#g-thorakal">Im Glossar ansehen</a></span></span> Aortenaneurysma ist sie im Brustkorb erweitert – häufig im herznahen, aufsteigenden Teil, der <span class="term"><button type="button" class="term-btn" aria-expanded="false" aria-controls="tt-13" aria-describedby="tt-13">Aorta ascendens<span class="term-i" aria-hidden="true">ⓘ</span></button><span class="term-pop" id="tt-13"><strong>Aorta ascendens:</strong> Der aufsteigende, herznahe Anfangsteil der Hauptschlagader – das kurze Stück direkt nach dem Herzen, bevor die Aorta ihren Bogen macht. <a class="term-more" href="glossar.html#g-aorta-ascendens">Im Glossar ansehen</a></span></span>.</p>
+        <p class="mt-4">Zu den Faktoren, die die Aortenwand belasten oder schwächen können, gehören <span class="term"><button type="button" class="term-btn" aria-expanded="false" aria-controls="tt-14" aria-describedby="tt-14">Bluthochdruck<span class="term-i" aria-hidden="true">ⓘ</span></button><span class="term-pop" id="tt-14"><strong>Hypertonie (Bluthochdruck):</strong> Dauerhaft zu hoher Druck in den Schlagadern. Er verursacht meist keine Beschwerden, erhöht aber das Risiko für Herz-Kreislauf-Erkrankungen. <a class="term-more" href="glossar.html#g-hypertonie">Im Glossar ansehen</a></span></span>, <span class="term"><button type="button" class="term-btn" aria-expanded="false" aria-controls="tt-15" aria-describedby="tt-15">Gefäßverkalkung<span class="term-i" aria-hidden="true">ⓘ</span></button><span class="term-pop" id="tt-15"><strong>Arteriosklerose („Gefäßverkalkung“):</strong> Ablagerungen und Verhärtungen in der Wand von Schlagadern. Sie gehört zu den Risikofaktoren für Erkrankungen der Aorta. <a class="term-more" href="glossar.html#g-arteriosklerose">Im Glossar ansehen</a></span></span>, eine angeborene <span class="term"><button type="button" class="term-btn" aria-expanded="false" aria-controls="tt-16" aria-describedby="tt-16">bikuspide Aortenklappe<span class="term-i" aria-hidden="true">ⓘ</span></button><span class="term-pop" id="tt-16"><strong>Bikuspide Aortenklappe:</strong> Eine angeborene Besonderheit: Die Herzklappe am Ausgang zur Aorta hat zwei statt drei Segel. Sie geht häufiger mit einer Erweiterung der Aorta einher. <a class="term-more" href="glossar.html#g-bikuspid">Im Glossar ansehen</a></span></span> und erbliche Bindegewebserkrankungen wie das <span class="term"><button type="button" class="term-btn" aria-expanded="false" aria-controls="tt-17" aria-describedby="tt-17">Marfan-Syndrom<span class="term-i" aria-hidden="true">ⓘ</span></button><span class="term-pop" id="tt-17"><strong>Marfan-Syndrom:</strong> Eine erbliche Erkrankung des Bindegewebes, bei der unter anderem die Aortenwand weniger stabil sein kann. <a class="term-more" href="glossar.html#g-marfan">Im Glossar ansehen</a></span></span>.</p>
+        <span class="src-row"><a class="src-badge" href="https://gesund.bund.de/aortendissektion" target="_blank" rel="noopener noreferrer" title="Bundesministerium für Gesundheit – gesund.bund.de (in Zusammenarbeit mit dem IQWiG) – Aortendissektion: Ursachen und Therapie (Stand 29.06.2021, laut Anbieter in Überarbeitung)"><svg aria-hidden="true" viewBox="0 0 20 20" class="h-3.5 w-3.5 shrink-0" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 10h9M9 5l5 5-5 5"/></svg><span>Quelle: gesund.bund.de (BMG/IQWiG): Aortendissektion&nbsp;↗</span><span class="sr-only"> (externer Link, öffnet in neuem Tab)</span></a><a class="src-badge" href="https://www.gesundheitsinformation.de/entscheidungshilfe-brustaorten-aneurysma-welche-behandlungsmoeglichkeiten-habe-ich.html" target="_blank" rel="noopener noreferrer" title="IQWiG – Gesundheitsinformation.de – Entscheidungshilfe: Brustaorten-Aneurysma – welche Behandlungsmöglichkeiten habe ich? (erstellt 15.01.2025)"><svg aria-hidden="true" viewBox="0 0 20 20" class="h-3.5 w-3.5 shrink-0" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 10h9M9 5l5 5-5 5"/></svg><span>Quelle: IQWiG: Brustaorten-Aneurysma&nbsp;↗</span><span class="sr-only"> (externer Link, öffnet in neuem Tab)</span></a><a class="src-badge" href="https://doi.org/10.1093/eurheartj/ehae179" target="_blank" rel="noopener noreferrer" title="European Society of Cardiology (ESC) – 2024 ESC Guidelines for the management of peripheral arterial and aortic diseases. Mazzolai L et al. Eur Heart J 2024;45(36):3538–3700."><svg aria-hidden="true" viewBox="0 0 20 20" class="h-3.5 w-3.5 shrink-0" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 10h9M9 5l5 5-5 5"/></svg><span>Quelle: ESC-Leitlinie Aortenerkrankungen 2024&nbsp;↗</span><span class="sr-only"> (externer Link, öffnet in neuem Tab)</span></a></span>
+      </article>
+    </div>
+  </section>
+
+  <!-- 3 -->
+  <section id="warum-blutdruck" aria-labelledby="h-warum" class="mt-20 bg-sage-50 py-16">
+    <div class="container-page">
+      <div class="prose-c">
+        <p class="eyebrow">Der physikalische Zusammenhang</p>
+        <h2 id="h-warum" class="h-section mt-3">Warum Blutdrucksenkung die Gefäßwand schützt</h2>
+        <p class="mt-5">Stellen Sie sich einen Gartenschlauch vor. Drehen Sie den Wasserhahn weit auf, steht der Schlauch unter Spannung. Hat der Schlauch eine geweitete, dünnere Stelle, wird genau diese Stelle besonders stark beansprucht.</p>
+        <p>Ähnlich ist es in der Aorta. Das Blut drückt mit jedem Herzschlag von innen gegen die Wand. Die Kraft, die dabei in der Wand wirkt, nennt man <span class="term"><button type="button" class="term-btn" aria-expanded="false" aria-controls="tt-18" aria-describedby="tt-18">Wandspannung<span class="term-i" aria-hidden="true">ⓘ</span></button><span class="term-pop" id="tt-18"><strong>Wandspannung:</strong> Die Zugkraft, die in einer Gefäßwand wirkt. Sie wird größer, je höher der Druck im Inneren und je weiter das Gefäß ist – vergleichbar mit einem prall aufgepumpten Ballon. <a class="term-more" href="glossar.html#g-wandspannung">Im Glossar ansehen</a></span></span>. Vereinfacht gilt: Je <strong>höher der Druck</strong> und je <strong>weiter das Gefäß</strong>, desto größer die Spannung in der Wand. Eine geweitete Stelle ist also doppelt gefordert.</p>
+        <p>Ein gut eingestellter Blutdruck nimmt Druck von der Wand. Deshalb gehört die Blutdruckkontrolle bei Aortenerkrankungen zu den zentralen Behandlungszielen. Auch <strong>plötzliche starke Blutdruckspitzen</strong> – etwa beim Heben sehr schwerer Gewichte – gelten als Belastung für eine vorgeschädigte Aortenwand.</p>
+        <span class="src-row"><a class="src-badge" href="https://gesund.bund.de/aortendissektion" target="_blank" rel="noopener noreferrer" title="Bundesministerium für Gesundheit – gesund.bund.de (in Zusammenarbeit mit dem IQWiG) – Aortendissektion: Ursachen und Therapie (Stand 29.06.2021, laut Anbieter in Überarbeitung)"><svg aria-hidden="true" viewBox="0 0 20 20" class="h-3.5 w-3.5 shrink-0" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 10h9M9 5l5 5-5 5"/></svg><span>Quelle: gesund.bund.de (BMG/IQWiG): Aortendissektion&nbsp;↗</span><span class="sr-only"> (externer Link, öffnet in neuem Tab)</span></a><a class="src-badge" href="https://doi.org/10.1093/eurheartj/ehae179" target="_blank" rel="noopener noreferrer" title="European Society of Cardiology (ESC) – 2024 ESC Guidelines for the management of peripheral arterial and aortic diseases. Mazzolai L et al. Eur Heart J 2024;45(36):3538–3700."><svg aria-hidden="true" viewBox="0 0 20 20" class="h-3.5 w-3.5 shrink-0" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 10h9M9 5l5 5-5 5"/></svg><span>Quelle: ESC-Leitlinie Aortenerkrankungen 2024&nbsp;↗</span><span class="sr-only"> (externer Link, öffnet in neuem Tab)</span></a><a class="src-badge" href="https://pubmed.ncbi.nlm.nih.gov/36322642/" target="_blank" rel="noopener noreferrer" title="American College of Cardiology / American Heart Association – 2022 ACC/AHA Guideline for the Diagnosis and Management of Aortic Disease. Isselbacher EM et al. Circulation 2022 (PubMed 36322642)."><svg aria-hidden="true" viewBox="0 0 20 20" class="h-3.5 w-3.5 shrink-0" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 10h9M9 5l5 5-5 5"/></svg><span>Quelle: ACC/AHA-Leitlinie Aorta 2022&nbsp;↗</span><span class="sr-only"> (externer Link, öffnet in neuem Tab)</span></a></span>
+      </div>
+
+      <figure class="fig mt-10">
+        <img src="assets/img/gefaesswand.svg" width="820" height="420" class="w-full bg-cream" loading="lazy" alt="Schematische Grafik mit zwei Gefäß-Querschnitten. Links ein normal weites Gefäß mit kräftiger Wand und kurzen Druckpfeilen: geringere Wandspannung. Rechts ein erweitertes Gefäß mit dünnerer Wand und vielen langen Druckpfeilen: höhere Wandspannung. Darunter die Formel: Wandspannung ungefähr gleich Druck mal Radius geteilt durch Wanddicke.">
+        <figcaption><strong class="text-navy">Abbildung 2:</strong> Höherer Druck und größerer Durchmesser erhöhen die Spannung in der Gefäßwand. Ein gut eingestellter Blutdruck entlastet sie. Physikalisch vereinfachte Darstellung (Gesetz von Laplace).</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- 4 -->
+  <section id="blutdruck-verstehen" aria-labelledby="h-werte" class="container-page mt-20">
+    <div class="prose-c">
+      <h2 id="h-werte" class="h-section">Blutdruckwerte lesen</h2>
+      <p class="mt-5">Ein Blutdruckwert besteht aus zwei Zahlen, zum Beispiel „130 zu 80“. Die Einheit ist <span class="term"><button type="button" class="term-btn" aria-expanded="false" aria-controls="tt-19" aria-describedby="tt-19">mmHg<span class="term-i" aria-hidden="true">ⓘ</span></button><span class="term-pop" id="tt-19"><strong>mmHg:</strong> Millimeter Quecksilbersäule – die übliche Maßeinheit für den Blutdruck. Beispiel: „130 zu 80 mmHg“. <a class="term-more" href="glossar.html#g-mmhg">Im Glossar ansehen</a></span></span>.</p>
+    </div>
+    <div class="mt-8 grid max-w-4xl gap-6 sm:grid-cols-2">
+      <div class="card p-6">
+        <p class="font-serif text-5xl font-semibold text-navy">130<span class="text-2xl text-ink-soft"> / …</span></p>
+        <p class="mt-3 font-bold text-navy">Oberer Wert</p>
+        <p class="mt-1">Entsteht, wenn das Herz sich zusammenzieht und Blut auswirft – die <span class="term"><button type="button" class="term-btn" aria-expanded="false" aria-controls="tt-20" aria-describedby="tt-20">Systole<span class="term-i" aria-hidden="true">ⓘ</span></button><span class="term-pop" id="tt-20"><strong>Systole (oberer Wert):</strong> Die Phase, in der sich das Herz zusammenzieht und Blut in die Gefäße pumpt. Der dabei gemessene Druck ist der obere, höhere Blutdruckwert. <a class="term-more" href="glossar.html#g-systole">Im Glossar ansehen</a></span></span>.</p>
+      </div>
+      <div class="card p-6">
+        <p class="font-serif text-5xl font-semibold text-navy"><span class="text-2xl text-ink-soft">… / </span>80</p>
+        <p class="mt-3 font-bold text-navy">Unterer Wert</p>
+        <p class="mt-1">Entsteht, wenn das Herz sich entspannt und neu füllt – die <span class="term"><button type="button" class="term-btn" aria-expanded="false" aria-controls="tt-21" aria-describedby="tt-21">Diastole<span class="term-i" aria-hidden="true">ⓘ</span></button><span class="term-pop" id="tt-21"><strong>Diastole (unterer Wert):</strong> Die Phase, in der das Herz sich entspannt und wieder mit Blut füllt. Der dabei gemessene Druck ist der untere, niedrigere Blutdruckwert. <a class="term-more" href="glossar.html#g-diastole">Im Glossar ansehen</a></span></span>.</p>
+      </div>
+    </div>
+    <div class="prose-c mt-6">
+      <p>Die Zahlen oben sind nur ein Beispiel zur Erklärung, kein Zielwert. Bluthochdruck verursacht meist <strong>keine Beschwerden</strong>. Man merkt ihn also oft nicht – regelmäßiges Messen ist deshalb so wertvoll.</p>
+      <span class="src-row"><a class="src-badge" href="https://www.gesundheitsinformation.de/bluthochdruck-hypertonie.html" target="_blank" rel="noopener noreferrer" title="IQWiG – Gesundheitsinformation.de – Bluthochdruck (Hypertonie) – Symptome, Ursachen, Behandlung"><svg aria-hidden="true" viewBox="0 0 20 20" class="h-3.5 w-3.5 shrink-0" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 10h9M9 5l5 5-5 5"/></svg><span>Quelle: IQWiG: Bluthochdruck&nbsp;↗</span><span class="sr-only"> (externer Link, öffnet in neuem Tab)</span></a><a class="src-badge" href="https://www.hochdruckliga.de/betroffene/blutdruckmessung" target="_blank" rel="noopener noreferrer" title="Deutsche Hochdruckliga e.V. DHL® – Blutdruck richtig messen – Hinweise zur Heimblutdruckmessung, Manschette, Messgeräten und Dokumentation"><svg aria-hidden="true" viewBox="0 0 20 20" class="h-3.5 w-3.5 shrink-0" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 10h9M9 5l5 5-5 5"/></svg><span>Quelle: Deutsche Hochdruckliga: Richtig messen&nbsp;↗</span><span class="sr-only"> (externer Link, öffnet in neuem Tab)</span></a></span>
+    </div>
+  </section>
+
+  <!-- 5 -->
+  <section id="kontrollen" aria-labelledby="h-kontrollen" class="container-page mt-20">
+    <div class="prose-c">
+      <h2 id="h-kontrollen" class="h-section">Regelmäßige Kontrollen &amp; gemeinsame Entscheidungen</h2>
+      <p class="mt-5">Ein Aortenaneurysma wird in festen Abständen mit bildgebenden Verfahren kontrolliert. Dazu gehören die <span class="term"><button type="button" class="term-btn" aria-expanded="false" aria-controls="tt-22" aria-describedby="tt-22">Echokardiographie<span class="term-i" aria-hidden="true">ⓘ</span></button><span class="term-pop" id="tt-22"><strong>Echokardiographie (Herzultraschall):</strong> Eine schmerzfreie Ultraschalluntersuchung des Herzens. Damit lassen sich Herzkammern, Herzklappen und der herznahe Teil der Aorta darstellen. <a class="term-more" href="glossar.html#g-echokardiographie">Im Glossar ansehen</a></span></span>, die <span class="term"><button type="button" class="term-btn" aria-expanded="false" aria-controls="tt-23" aria-describedby="tt-23">CT<span class="term-i" aria-hidden="true">ⓘ</span></button><span class="term-pop" id="tt-23"><strong>CT (Computertomographie):</strong> Ein Röntgenverfahren, das den Körper in vielen dünnen Schichtbildern zeigt. Mit Kontrastmittel lassen sich Gefäße wie die Aorta genau ausmessen. <a class="term-more" href="glossar.html#g-ct">Im Glossar ansehen</a></span></span> oder die <span class="term"><button type="button" class="term-btn" aria-expanded="false" aria-controls="tt-24" aria-describedby="tt-24">MRT<span class="term-i" aria-hidden="true">ⓘ</span></button><span class="term-pop" id="tt-24"><strong>MRT (Magnetresonanztomographie):</strong> Ein Schichtbild-Verfahren mit Magnetfeldern statt Röntgenstrahlen. Es kann die Aorta ebenfalls genau darstellen. <a class="term-more" href="glossar.html#g-mrt">Im Glossar ansehen</a></span></span>. So sieht Ihr Behandlungsteam, ob sich die Aorta verändert.</p>
+      <p>Ob und wann eine vorbeugende Operation sinnvoll ist, hängt von mehreren Faktoren ab – etwa der Größe und dem Wachstum der Erweiterung, der Ursache und Ihrem allgemeinen Gesundheitszustand. Diese Entscheidung treffen Sie gemeinsam mit Ihrem Behandlungsteam. Die Entscheidungshilfe des IQWiG kann Sie dabei unterstützen.</p>
+      <span class="src-row"><a class="src-badge" href="https://doi.org/10.1093/eurheartj/ehae179" target="_blank" rel="noopener noreferrer" title="European Society of Cardiology (ESC) – 2024 ESC Guidelines for the management of peripheral arterial and aortic diseases. Mazzolai L et al. Eur Heart J 2024;45(36):3538–3700."><svg aria-hidden="true" viewBox="0 0 20 20" class="h-3.5 w-3.5 shrink-0" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 10h9M9 5l5 5-5 5"/></svg><span>Quelle: ESC-Leitlinie Aortenerkrankungen 2024&nbsp;↗</span><span class="sr-only"> (externer Link, öffnet in neuem Tab)</span></a><a class="src-badge" href="https://pubmed.ncbi.nlm.nih.gov/36322642/" target="_blank" rel="noopener noreferrer" title="American College of Cardiology / American Heart Association – 2022 ACC/AHA Guideline for the Diagnosis and Management of Aortic Disease. Isselbacher EM et al. Circulation 2022 (PubMed 36322642)."><svg aria-hidden="true" viewBox="0 0 20 20" class="h-3.5 w-3.5 shrink-0" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 10h9M9 5l5 5-5 5"/></svg><span>Quelle: ACC/AHA-Leitlinie Aorta 2022&nbsp;↗</span><span class="sr-only"> (externer Link, öffnet in neuem Tab)</span></a><a class="src-badge" href="https://www.gesundheitsinformation.de/entscheidungshilfe-brustaorten-aneurysma-welche-behandlungsmoeglichkeiten-habe-ich.html" target="_blank" rel="noopener noreferrer" title="IQWiG – Gesundheitsinformation.de – Entscheidungshilfe: Brustaorten-Aneurysma – welche Behandlungsmöglichkeiten habe ich? (erstellt 15.01.2025)"><svg aria-hidden="true" viewBox="0 0 20 20" class="h-3.5 w-3.5 shrink-0" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 10h9M9 5l5 5-5 5"/></svg><span>Quelle: IQWiG: Brustaorten-Aneurysma&nbsp;↗</span><span class="sr-only"> (externer Link, öffnet in neuem Tab)</span></a></span>
+      <span class="review-flag" role="note"><svg aria-hidden="true" viewBox="0 0 20 20" class="h-4 w-4 shrink-0" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M10 2v6m0 4h.01M3 17h14L10 3 3 17z"/></svg><span><strong>Ärztliche Freigabe erforderlich:</strong> Hier bewusst KEINE Durchmesser-Grenzwerte oder Kontrollintervalle genannt. Falls gewünscht, nur nach ärztlicher Freigabe aus der ESC-Leitlinie 2024 ergänzen.</span></span>
+      <p class="mt-6"><a class="link" href="helfer.html#checkliste">Fragen für Ihr nächstes Arztgespräch vorbereiten →</a></p>
+    </div>
+  </section>
+</main>
+
+<aside aria-label="Wichtiger Hinweis" class="mt-20 border-y border-navy-100 bg-navy-50">
+  <div class="container-page flex flex-col gap-4 py-8 sm:flex-row sm:items-start">
+    <svg aria-hidden="true" viewBox="0 0 24 24" class="h-8 w-8 shrink-0 text-navy" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="10"/><path d="M12 8h.01M11 12h1v5h1"/></svg>
+    <div class="max-w-prose">
+      <p class="font-serif text-xl font-semibold text-navy">Diese Website ersetzt keine ärztliche Beratung.</p>
+      <p class="mt-2">Sie hilft Ihnen, Ihre Erkrankung besser zu verstehen und Gespräche mit Ihrem Behandlungsteam vorzubereiten. Ihre persönlichen Zielwerte, Medikamente und Belastungsgrenzen legen Sie immer gemeinsam mit Ihrer Ärztin oder Ihrem Arzt fest. Ändern Sie Ihre Behandlung nie eigenständig.</p>
+      <p class="mt-3 font-bold">Bei akuten Beschwerden: <a class="text-coral-700 underline underline-offset-4" href="tel:112">Notruf 112</a> · Ärztlicher Bereitschaftsdienst: <a class="link" href="tel:116117">116 117</a></p>
+    </div>
+  </div>
+</aside>
+
+<footer role="contentinfo" class="bg-navy-900 text-white">
+  <div class="container-page grid gap-10 py-12 sm:grid-cols-2 lg:grid-cols-4">
+    <div>
+      <p class="font-serif text-xl font-semibold">BlutdruckHelfer</p>
+      <p class="mt-2 text-base text-navy-100">Ruhige, leitlinienbasierte Informationen zu Bluthochdruck bei Herz- und Aortenaneurysma.</p>
+    </div>
+    <nav aria-label="Inhalte">
+      <p class="font-bold">Inhalte</p>
+      <ul class="mt-3 space-y-2 text-base text-navy-100" role="list">
+        <li><a class="hover:underline" href="grundlagen.html">Grundlagenwissen</a></li>
+        <li><a class="hover:underline" href="blutdruck.html">Blutdruck richtig messen</a></li>
+        <li><a class="hover:underline" href="alltag.html">Alltag &amp; Bewegung</a></li>
+        <li><a class="hover:underline" href="notfall.html">Notfall-Warnzeichen</a></li>
+      </ul>
+    </nav>
+    <nav aria-label="Werkzeuge">
+      <p class="font-bold">Werkzeuge &amp; Wissen</p>
+      <ul class="mt-3 space-y-2 text-base text-navy-100" role="list">
+        <li><a class="hover:underline" href="helfer.html#tagebuch">Blutdruck-Tagebuch</a></li>
+        <li><a class="hover:underline" href="helfer.html#checkliste">Arztgespräch-Checkliste</a></li>
+        <li><a class="hover:underline" href="glossar.html">Glossar</a></li>
+        <li><a class="hover:underline" href="glossar.html#quellen">Quellenverzeichnis</a></li>
+      </ul>
+    </nav>
+    <div>
+      <p class="font-bold">Rechtliches</p>
+      <ul class="mt-3 space-y-2 text-base text-navy-100" role="list">
+        <li><a class="hover:underline" href="datenschutz.html">Datenschutz</a></li>
+        <li><a class="hover:underline" href="datenschutz.html#impressum">Impressum</a></li>
+      </ul>
+      <p class="mt-4 text-sm text-navy-100">Keine Cookies · keine Tracker · Tagebuchdaten bleiben nur auf Ihrem Gerät.</p>
+    </div>
+  </div>
+  <div class="border-t border-white/10">
+    <p class="container-page py-5 text-sm text-navy-100">© 2026 BlutdruckHelfer · Medizinischer Inhaltsstand: Dezember 2026 · <span class="placeholder !bg-transparent !text-amber-50">[PLATZHALTER: Name der medizinisch verantwortlichen Ärztin / des Arztes &amp; Datum der Freigabe]</span></p>
+  </div>
+</footer>
+
+<script src="assets/js/main.js" defer></script>
+
+</body>
+</html>

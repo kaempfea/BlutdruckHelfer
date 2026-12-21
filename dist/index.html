@@ -1,0 +1,226 @@
+
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Bluthochdruck bei Herz- &amp; Aortenaneurysma · BlutdruckHelfer</title>
+  <meta name="description" content="Ruhige, leitlinienbasierte Informationen für Betroffene und Angehörige: Bluthochdruck bei Herz- oder Aortenaneurysma verstehen, richtig messen und den Alltag sicher gestalten.">
+  <meta name="theme-color" content="#FAF9F6">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <!-- DSGVO: keine externen Skripte, Schriften, Tracker oder CDNs. Alles wird lokal ausgeliefert. -->
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; style-src 'self'; script-src 'self'; font-src 'self'; connect-src 'none'; frame-src 'none'; object-src 'none'; base-uri 'self'; form-action 'none'">
+  <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="assets/fonts/atkinson-400.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="assets/site.css">
+  <script src="assets/js/fontsize-init.js"></script>
+</head>
+
+<body>
+<a href="#main" class="skip-link sr-only focus:not-sr-only focus:fixed focus:left-4 focus:top-4 focus:z-[100] focus:rounded-xl focus:bg-navy focus:px-5 focus:py-3 focus:font-bold focus:text-white">Zum Inhalt springen</a>
+
+<header role="banner" class="sticky top-0 z-50 border-b border-cream-200 bg-cream/95 backdrop-blur supports-[backdrop-filter]:bg-cream/85">
+  <div class="container-page flex items-center gap-3 py-3">
+    <a href="index.html" class="mr-auto flex items-center gap-2.5 rounded-lg py-1 font-serif text-xl font-semibold text-navy" aria-label="BlutdruckHelfer – zur Startseite">
+      <svg aria-hidden="true" viewBox="0 0 32 32" class="h-9 w-9"><rect width="32" height="32" rx="9" fill="#4A7C59"/><path d="M16 24s-7-4.3-7-9.4A3.9 3.9 0 0 1 16 12a3.9 3.9 0 0 1 7 2.6C23 19.7 16 24 16 24z" fill="#FAF9F6"/><path d="M8 17h4l1.5-2.5 2 4 1.5-2.5H24" fill="none" stroke="#1E3A5F" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      <span>Blutdruck<span class="text-sage-700">Helfer</span></span>
+    </a>
+
+    <nav aria-label="Hauptnavigation" class="hidden lg:block">
+      <ul class="flex items-center gap-0.5" role="list">
+        <li><a class="nav-link" data-nav="start" aria-current="page" href="index.html">Start</a></li>
+        <li><a class="nav-link" data-nav="grundlagen" href="grundlagen.html">Grundlagen</a></li>
+        <li><a class="nav-link" data-nav="blutdruck" href="blutdruck.html">Blutdruck</a></li>
+        <li><a class="nav-link" data-nav="alltag" href="alltag.html">Alltag &amp; Sport</a></li>
+        <li><a class="nav-link" data-nav="helfer" href="helfer.html">Helfer</a></li>
+        <li><a class="nav-link" data-nav="glossar" href="glossar.html">Glossar</a></li>
+      </ul>
+    </nav>
+
+    <div class="no-print hidden items-center rounded-xl border border-cream-200 bg-white sm:flex" role="group" aria-label="Schriftgröße">
+      <button type="button" class="h-11 w-10 rounded-l-xl font-bold text-navy hover:bg-navy-50" data-fs-step="-1" aria-label="Schrift verkleinern">A−</button>
+      <button type="button" class="h-11 w-10 rounded-r-xl text-lg font-bold text-navy hover:bg-navy-50" data-fs-step="1" aria-label="Schrift vergrößern">A+</button>
+    </div>
+
+    <a href="notfall.html" class="btn min-h-[44px] whitespace-nowrap bg-coral-700 px-3.5 py-2 text-base text-white hover:bg-[#8a301e]" data-nav="notfall" aria-label="Notfall-Warnzeichen – Notruf 112">
+      <svg aria-hidden="true" viewBox="0 0 24 24" class="h-5 w-5 shrink-0" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg>
+      <span>Notfall · 112</span>
+    </a>
+
+    <button type="button" class="no-print inline-flex h-11 w-11 items-center justify-center rounded-xl border border-cream-200 bg-white text-navy lg:hidden" aria-expanded="false" aria-controls="mobile-nav" data-menu-toggle>
+      <span class="sr-only">Menü öffnen</span>
+      <svg aria-hidden="true" viewBox="0 0 24 24" class="h-6 w-6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+    </button>
+  </div>
+
+  <nav id="mobile-nav" aria-label="Hauptnavigation (mobil)" class="hidden border-t border-cream-200 bg-cream lg:hidden">
+    <ul class="container-page grid gap-1 py-3" role="list">
+      <li><a class="nav-link w-full" data-nav="start" aria-current="page" href="index.html">Start</a></li>
+      <li><a class="nav-link w-full" data-nav="grundlagen" href="grundlagen.html">Grundlagen</a></li>
+      <li><a class="nav-link w-full" data-nav="blutdruck" href="blutdruck.html">Blutdruck messen</a></li>
+      <li><a class="nav-link w-full" data-nav="alltag" href="alltag.html">Alltag &amp; Bewegung</a></li>
+      <li><a class="nav-link w-full" data-nav="helfer" href="helfer.html">Tagebuch &amp; Checkliste</a></li>
+      <li><a class="nav-link w-full" data-nav="glossar" href="glossar.html">Glossar &amp; Quellen</a></li>
+      <li class="mt-2 flex gap-2" role="group" aria-label="Schriftgröße">
+        <button type="button" class="btn-ghost flex-1" data-fs-step="-1">Schrift A−</button>
+        <button type="button" class="btn-ghost flex-1" data-fs-step="1">Schrift A+</button>
+      </li>
+    </ul>
+  </nav>
+</header>
+
+
+<main id="main">
+  <!-- HERO -->
+  <section aria-labelledby="hero-title" class="relative overflow-hidden">
+    <div class="container-page grid items-center gap-10 pb-16 pt-10 lg:grid-cols-[1.05fr_1fr] lg:pt-16">
+      <div>
+        <p class="eyebrow">Information &amp; Hilfe für Betroffene und Angehörige</p>
+        <h1 id="hero-title" class="mt-4 text-4xl font-semibold sm:text-5xl lg:text-[3.4rem]">Gut leben mit Bluthochdruck und Aneurysma.</h1>
+        <p class="lead mt-6 max-w-prose">Die Diagnose kann verunsichern. Das ist ganz normal. Hier finden Sie ruhig und verständlich erklärt, was im Körper passiert – und was Sie selbst Gutes tun können: zum Beispiel den Blutdruck richtig messen und sich im Alltag sicher bewegen.</p>
+        <p class="mt-4 max-w-prose">Alle Inhalte stützen sich auf Leitlinien und Fachgesellschaften. An jeder Empfehlung finden Sie die Quelle direkt verlinkt.</p>
+        <span class="src-row"><a class="src-badge" href="https://doi.org/10.1093/eurheartj/ehae178" target="_blank" rel="noopener noreferrer" title="European Society of Cardiology (ESC) – 2024 ESC Guidelines for the management of elevated blood pressure and hypertension. McEvoy JW et al. Eur Heart J 2024;45:3912–4018."><svg aria-hidden="true" viewBox="0 0 20 20" class="h-3.5 w-3.5 shrink-0" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 10h9M9 5l5 5-5 5"/></svg><span>Quelle: ESC-Leitlinie Bluthochdruck 2024&nbsp;↗</span><span class="sr-only"> (externer Link, öffnet in neuem Tab)</span></a><a class="src-badge" href="https://doi.org/10.1093/eurheartj/ehae179" target="_blank" rel="noopener noreferrer" title="European Society of Cardiology (ESC) – 2024 ESC Guidelines for the management of peripheral arterial and aortic diseases. Mazzolai L et al. Eur Heart J 2024;45(36):3538–3700."><svg aria-hidden="true" viewBox="0 0 20 20" class="h-3.5 w-3.5 shrink-0" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 10h9M9 5l5 5-5 5"/></svg><span>Quelle: ESC-Leitlinie Aortenerkrankungen 2024&nbsp;↗</span><span class="sr-only"> (externer Link, öffnet in neuem Tab)</span></a><a class="src-badge" href="https://www.hochdruckliga.de/betroffene/blutdruckmessung" target="_blank" rel="noopener noreferrer" title="Deutsche Hochdruckliga e.V. DHL® – Blutdruck richtig messen – Hinweise zur Heimblutdruckmessung, Manschette, Messgeräten und Dokumentation"><svg aria-hidden="true" viewBox="0 0 20 20" class="h-3.5 w-3.5 shrink-0" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 10h9M9 5l5 5-5 5"/></svg><span>Quelle: Deutsche Hochdruckliga: Richtig messen&nbsp;↗</span><span class="sr-only"> (externer Link, öffnet in neuem Tab)</span></a></span>
+        <div class="mt-8 flex flex-wrap gap-3">
+          <a href="grundlagen.html" class="btn-primary">Grundlagen verstehen
+            <svg aria-hidden="true" viewBox="0 0 20 20" class="h-5 w-5" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 10h11M11 5l5 5-5 5"/></svg></a>
+          <a href="helfer.html#tagebuch" class="btn-ghost">Blutdruck-Tagebuch öffnen</a>
+        </div>
+      </div>
+      <figure class="fig">
+        <picture>
+          <source srcset="assets/img/hero-spaziergang.webp" type="image/webp">
+          <img src="assets/img/hero-spaziergang.jpg" width="1344" height="756" class="aspect-[16/9] w-full object-cover" alt="Gemalte Illustration: Ein älteres Paar spaziert Arm in Arm auf einem sonnigen Weg durch einen grünen Park im Morgenlicht." fetchpriority="high">
+        </picture>
+        <figcaption>Regelmäßige, ruhige Bewegung wie Spazierengehen gehört für viele Menschen mit Bluthochdruck zu einem gesunden Alltag – das passende Maß besprechen Sie mit Ihrem Behandlungsteam.</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- SCHNELLZUGRIFF -->
+  <section aria-labelledby="quick-title" class="container-page">
+    <h2 id="quick-title" class="sr-only">Schnellzugriff</h2>
+    <ul class="grid gap-5 md:grid-cols-3" role="list">
+      <li>
+        <a href="notfall.html" class="card group flex h-full flex-col border-2 border-coral-100 p-6 transition-shadow hover:shadow-lift">
+          <span class="inline-flex h-12 w-12 items-center justify-center rounded-xl bg-coral-50 text-coral-700"><svg aria-hidden="true" viewBox="0 0 24 24" class="h-7 w-7" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 9v4m0 4h.01M10.3 3.9 1.8 18a2 2 0 0 0 1.7 3h17a2 2 0 0 0 1.7-3L13.7 3.9a2 2 0 0 0-3.4 0z"/></svg></span>
+          <span class="mt-4 font-serif text-2xl font-semibold text-navy">Notfall-Warnzeichen</span>
+          <span class="mt-2 text-ink-soft">Plötzlicher, heftiger Schmerz in Brust oder Rücken? Sofort <strong class="text-coral-700">112</strong> rufen. Alle Warnzeichen auf einen Blick.</span>
+          <span class="mt-auto pt-4 font-bold text-coral-700 group-hover:underline">Warnzeichen ansehen →</span>
+        </a>
+      </li>
+      <li>
+        <a href="blutdruck.html" class="card group flex h-full flex-col p-6 transition-shadow hover:shadow-lift">
+          <span class="inline-flex h-12 w-12 items-center justify-center rounded-xl bg-navy-50 text-navy"><svg aria-hidden="true" viewBox="0 0 24 24" class="h-7 w-7" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="13" r="8"/><path d="M12 13l3-3M12 2v3"/></svg></span>
+          <span class="mt-4 font-serif text-2xl font-semibold text-navy">Blutdruck richtig messen</span>
+          <span class="mt-2 text-ink-soft">Schritt für Schritt zu verlässlichen Werten – mit Bild-Anleitung nach den Empfehlungen der Deutschen Hochdruckliga.</span>
+          <span class="mt-auto pt-4 font-bold text-navy group-hover:underline">Zur Anleitung →</span>
+        </a>
+      </li>
+      <li>
+        <a href="alltag.html" class="card group flex h-full flex-col p-6 transition-shadow hover:shadow-lift">
+          <span class="inline-flex h-12 w-12 items-center justify-center rounded-xl bg-sage-50 text-sage-700"><svg aria-hidden="true" viewBox="0 0 24 24" class="h-7 w-7" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="13" cy="4" r="2"/><path d="M8 21l3-6 3 3v5M7 12l3-4 4 2 3 3"/></svg></span>
+          <span class="mt-4 font-serif text-2xl font-semibold text-navy">Alltag &amp; Bewegung</span>
+          <span class="mt-2 text-ink-soft">Was tut gut, was sollten Sie vorher ärztlich abklären? Übersichtliche Tipp-Karten mit Quellen.</span>
+          <span class="mt-auto pt-4 font-bold text-sage-700 group-hover:underline">Tipps ansehen →</span>
+        </a>
+      </li>
+    </ul>
+  </section>
+
+  <!-- DAS WICHTIGSTE -->
+  <section aria-labelledby="key-title" class="container-page mt-20">
+    <div class="grid gap-10 lg:grid-cols-[1fr_1.2fr]">
+      <div>
+        <p class="eyebrow">Das Wichtigste in Kürze</p>
+        <h2 id="key-title" class="h-section mt-3">Drei Dinge, die Sie wissen sollten</h2>
+        <p class="lead mt-4">Sie können selbst viel beitragen. Die Behandlung bleibt aber immer Teamarbeit mit Ihrer Ärztin oder Ihrem Arzt.</p>
+      </div>
+      <ol class="space-y-5" role="list">
+        <li class="card p-6">
+          <p class="font-serif text-xl font-semibold text-navy"><span class="mr-2 text-sage-700">1.</span>Ein gut eingestellter Blutdruck entlastet die Gefäßwand.</p>
+          <p class="mt-2">Bei einem <span class="term"><button type="button" class="term-btn" aria-expanded="false" aria-controls="tt-27" aria-describedby="tt-27">Aneurysma<span class="term-i" aria-hidden="true">ⓘ</span></button><span class="term-pop" id="tt-27"><strong>Aneurysma:</strong> Eine dauerhafte, krankhafte Ausweitung oder Aussackung eines Blutgefäßes oder der Herzwand – ähnlich einer Stelle, an der ein Fahrradschlauch sich nach außen wölbt. <a class="term-more" href="glossar.html#g-aneurysma">Im Glossar ansehen</a></span></span> ist eine Stelle der <span class="term"><button type="button" class="term-btn" aria-expanded="false" aria-controls="tt-28" aria-describedby="tt-28">Hauptschlagader<span class="term-i" aria-hidden="true">ⓘ</span></button><span class="term-pop" id="tt-28"><strong>Aorta (Hauptschlagader):</strong> Das größte Blutgefäß des Körpers. Sie beginnt an der linken Herzkammer, macht einen Bogen und zieht dann durch Brust und Bauch nach unten – ungefähr in der Form eines Spazierstocks. <a class="term-more" href="glossar.html#g-aorta">Im Glossar ansehen</a></span></span> oder der Herzwand bereits geweitet. Blutdrucksenkung entlastet die Gefäßwand. Deshalb ist die Blutdruckkontrolle ein zentraler Teil der Behandlung.</p>
+          <span class="src-row"><a class="src-badge" href="https://gesund.bund.de/aortendissektion" target="_blank" rel="noopener noreferrer" title="Bundesministerium für Gesundheit – gesund.bund.de (in Zusammenarbeit mit dem IQWiG) – Aortendissektion: Ursachen und Therapie (Stand 29.06.2021, laut Anbieter in Überarbeitung)"><svg aria-hidden="true" viewBox="0 0 20 20" class="h-3.5 w-3.5 shrink-0" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 10h9M9 5l5 5-5 5"/></svg><span>Quelle: gesund.bund.de (BMG/IQWiG): Aortendissektion&nbsp;↗</span><span class="sr-only"> (externer Link, öffnet in neuem Tab)</span></a><a class="src-badge" href="https://doi.org/10.1093/eurheartj/ehae179" target="_blank" rel="noopener noreferrer" title="European Society of Cardiology (ESC) – 2024 ESC Guidelines for the management of peripheral arterial and aortic diseases. Mazzolai L et al. Eur Heart J 2024;45(36):3538–3700."><svg aria-hidden="true" viewBox="0 0 20 20" class="h-3.5 w-3.5 shrink-0" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 10h9M9 5l5 5-5 5"/></svg><span>Quelle: ESC-Leitlinie Aortenerkrankungen 2024&nbsp;↗</span><span class="sr-only"> (externer Link, öffnet in neuem Tab)</span></a></span>
+        </li>
+        <li class="card p-6">
+          <p class="font-serif text-xl font-semibold text-navy"><span class="mr-2 text-sage-700">2.</span>Messen zu Hause zeigt Ihren Alltags-Blutdruck.</p>
+          <p class="mt-2">In der Praxis sind Werte durch Aufregung oft höher (<span class="term"><button type="button" class="term-btn" aria-expanded="false" aria-controls="tt-29" aria-describedby="tt-29">Praxishypertonie<span class="term-i" aria-hidden="true">ⓘ</span></button><span class="term-pop" id="tt-29"><strong>Praxishypertonie („Weißkittel-Effekt“):</strong> In der Arztpraxis sind die Werte durch Aufregung höher als zu Hause. Deshalb sind Messungen im Alltag so wertvoll. <a class="term-more" href="glossar.html#g-praxishypertonie">Im Glossar ansehen</a></span></span>). Richtig durchgeführte Messungen zu Hause helfen Ihrem Behandlungsteam, die Therapie gezielt anzupassen.</p>
+          <span class="src-row"><a class="src-badge" href="https://www.hochdruckliga.de/betroffene/blutdruckmessung" target="_blank" rel="noopener noreferrer" title="Deutsche Hochdruckliga e.V. DHL® – Blutdruck richtig messen – Hinweise zur Heimblutdruckmessung, Manschette, Messgeräten und Dokumentation"><svg aria-hidden="true" viewBox="0 0 20 20" class="h-3.5 w-3.5 shrink-0" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 10h9M9 5l5 5-5 5"/></svg><span>Quelle: Deutsche Hochdruckliga: Richtig messen&nbsp;↗</span><span class="sr-only"> (externer Link, öffnet in neuem Tab)</span></a></span>
+        </li>
+        <li class="card p-6">
+          <p class="font-serif text-xl font-semibold text-navy"><span class="mr-2 text-sage-700">3.</span>Warnzeichen kennen gibt Sicherheit.</p>
+          <p class="mt-2">Eine <span class="term"><button type="button" class="term-btn" aria-expanded="false" aria-controls="tt-30" aria-describedby="tt-30">Aortendissektion<span class="term-i" aria-hidden="true">ⓘ</span></button><span class="term-pop" id="tt-30"><strong>Aortendissektion:</strong> Die innerste Schicht der Hauptschlagader reißt ein, Blut dringt in die Gefäßwand und spaltet sie auf. Ein seltener, aber lebensbedrohlicher Notfall – sofort 112 rufen. <a class="term-more" href="glossar.html#g-dissektion">Im Glossar ansehen</a></span></span> ist selten, aber ein Notfall. Typisch ist ein plötzlicher, heftiger, oft reißender Schmerz in Brust oder Rücken. Dann sofort <a class="font-bold text-coral-700 underline underline-offset-4" href="tel:112">112</a> rufen.</p>
+          <span class="src-row"><a class="src-badge" href="https://gesund.bund.de/aortendissektion" target="_blank" rel="noopener noreferrer" title="Bundesministerium für Gesundheit – gesund.bund.de (in Zusammenarbeit mit dem IQWiG) – Aortendissektion: Ursachen und Therapie (Stand 29.06.2021, laut Anbieter in Überarbeitung)"><svg aria-hidden="true" viewBox="0 0 20 20" class="h-3.5 w-3.5 shrink-0" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 10h9M9 5l5 5-5 5"/></svg><span>Quelle: gesund.bund.de (BMG/IQWiG): Aortendissektion&nbsp;↗</span><span class="sr-only"> (externer Link, öffnet in neuem Tab)</span></a><a class="src-badge" href="https://doi.org/10.1093/eurheartj/ehae179" target="_blank" rel="noopener noreferrer" title="European Society of Cardiology (ESC) – 2024 ESC Guidelines for the management of peripheral arterial and aortic diseases. Mazzolai L et al. Eur Heart J 2024;45(36):3538–3700."><svg aria-hidden="true" viewBox="0 0 20 20" class="h-3.5 w-3.5 shrink-0" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 10h9M9 5l5 5-5 5"/></svg><span>Quelle: ESC-Leitlinie Aortenerkrankungen 2024&nbsp;↗</span><span class="sr-only"> (externer Link, öffnet in neuem Tab)</span></a></span>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- ÜBERSICHT -->
+  <section aria-labelledby="map-title" class="container-page mt-20">
+    <p class="eyebrow">Orientierung</p>
+    <h2 id="map-title" class="h-section mt-3">Was Sie auf dieser Website finden</h2>
+    <ul class="mt-8 grid gap-5 sm:grid-cols-2 lg:grid-cols-3" role="list">
+      <li class="card p-6"><a class="font-serif text-xl font-semibold text-navy hover:underline" href="grundlagen.html">Grundlagenwissen</a><p class="mt-2 text-ink-soft">Herzwand- oder Aortenaneurysma? Und warum der Blutdruck so wichtig ist – mit Erklär-Grafiken.</p></li>
+      <li class="card p-6"><a class="font-serif text-xl font-semibold text-navy hover:underline" href="blutdruck.html">Blutdruck-Management</a><p class="mt-2 text-ink-soft">Richtig messen, Zielwerte verstehen, Medikamente zuverlässig einnehmen.</p></li>
+      <li class="card p-6"><a class="font-serif text-xl font-semibold text-navy hover:underline" href="alltag.html">Alltag, Sport &amp; Grenzen</a><p class="mt-2 text-ink-soft">Tipp-Karten: was empfohlen ist und was Sie ärztlich abklären sollten.</p></li>
+      <li class="card p-6"><a class="font-serif text-xl font-semibold text-navy hover:underline" href="helfer.html#tagebuch">Blutdruck-Tagebuch</a><p class="mt-2 text-ink-soft">Werte notieren, Durchschnitt sehen, für das Arztgespräch ausdrucken. Daten bleiben auf Ihrem Gerät.</p></li>
+      <li class="card p-6"><a class="font-serif text-xl font-semibold text-navy hover:underline" href="helfer.html#checkliste">Arztgespräch-Checkliste</a><p class="mt-2 text-ink-soft">Fragen zum Abhaken und Ausdrucken für den nächsten Termin.</p></li>
+      <li class="card p-6"><a class="font-serif text-xl font-semibold text-navy hover:underline" href="glossar.html">Glossar &amp; Quellen</a><p class="mt-2 text-ink-soft">Fachbegriffe in einfacher Sprache und alle Leitlinien auf einen Blick.</p></li>
+    </ul>
+    <p class="mt-6 max-w-prose text-ink-soft">Tipp: Unterstrichene Fachwörter mit <span class="font-bold text-sage-700">ⓘ</span> können Sie antippen oder anklicken – dann erscheint direkt eine kurze Erklärung. Probieren Sie es aus: <span class="term"><button type="button" class="term-btn" aria-expanded="false" aria-controls="tt-31" aria-describedby="tt-31">Systole<span class="term-i" aria-hidden="true">ⓘ</span></button><span class="term-pop" id="tt-31"><strong>Systole (oberer Wert):</strong> Die Phase, in der sich das Herz zusammenzieht und Blut in die Gefäße pumpt. Der dabei gemessene Druck ist der obere, höhere Blutdruckwert. <a class="term-more" href="glossar.html#g-systole">Im Glossar ansehen</a></span></span>.</p>
+  </section>
+</main>
+
+<aside aria-label="Wichtiger Hinweis" class="mt-20 border-y border-navy-100 bg-navy-50">
+  <div class="container-page flex flex-col gap-4 py-8 sm:flex-row sm:items-start">
+    <svg aria-hidden="true" viewBox="0 0 24 24" class="h-8 w-8 shrink-0 text-navy" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="10"/><path d="M12 8h.01M11 12h1v5h1"/></svg>
+    <div class="max-w-prose">
+      <p class="font-serif text-xl font-semibold text-navy">Diese Website ersetzt keine ärztliche Beratung.</p>
+      <p class="mt-2">Sie hilft Ihnen, Ihre Erkrankung besser zu verstehen und Gespräche mit Ihrem Behandlungsteam vorzubereiten. Ihre persönlichen Zielwerte, Medikamente und Belastungsgrenzen legen Sie immer gemeinsam mit Ihrer Ärztin oder Ihrem Arzt fest. Ändern Sie Ihre Behandlung nie eigenständig.</p>
+      <p class="mt-3 font-bold">Bei akuten Beschwerden: <a class="text-coral-700 underline underline-offset-4" href="tel:112">Notruf 112</a> · Ärztlicher Bereitschaftsdienst: <a class="link" href="tel:116117">116 117</a></p>
+    </div>
+  </div>
+</aside>
+
+<footer role="contentinfo" class="bg-navy-900 text-white">
+  <div class="container-page grid gap-10 py-12 sm:grid-cols-2 lg:grid-cols-4">
+    <div>
+      <p class="font-serif text-xl font-semibold">BlutdruckHelfer</p>
+      <p class="mt-2 text-base text-navy-100">Ruhige, leitlinienbasierte Informationen zu Bluthochdruck bei Herz- und Aortenaneurysma.</p>
+    </div>
+    <nav aria-label="Inhalte">
+      <p class="font-bold">Inhalte</p>
+      <ul class="mt-3 space-y-2 text-base text-navy-100" role="list">
+        <li><a class="hover:underline" href="grundlagen.html">Grundlagenwissen</a></li>
+        <li><a class="hover:underline" href="blutdruck.html">Blutdruck richtig messen</a></li>
+        <li><a class="hover:underline" href="alltag.html">Alltag &amp; Bewegung</a></li>
+        <li><a class="hover:underline" href="notfall.html">Notfall-Warnzeichen</a></li>
+      </ul>
+    </nav>
+    <nav aria-label="Werkzeuge">
+      <p class="font-bold">Werkzeuge &amp; Wissen</p>
+      <ul class="mt-3 space-y-2 text-base text-navy-100" role="list">
+        <li><a class="hover:underline" href="helfer.html#tagebuch">Blutdruck-Tagebuch</a></li>
+        <li><a class="hover:underline" href="helfer.html#checkliste">Arztgespräch-Checkliste</a></li>
+        <li><a class="hover:underline" href="glossar.html">Glossar</a></li>
+        <li><a class="hover:underline" href="glossar.html#quellen">Quellenverzeichnis</a></li>
+      </ul>
+    </nav>
+    <div>
+      <p class="font-bold">Rechtliches</p>
+      <ul class="mt-3 space-y-2 text-base text-navy-100" role="list">
+        <li><a class="hover:underline" href="datenschutz.html">Datenschutz</a></li>
+        <li><a class="hover:underline" href="datenschutz.html#impressum">Impressum</a></li>
+      </ul>
+      <p class="mt-4 text-sm text-navy-100">Keine Cookies · keine Tracker · Tagebuchdaten bleiben nur auf Ihrem Gerät.</p>
+    </div>
+  </div>
+  <div class="border-t border-white/10">
+    <p class="container-page py-5 text-sm text-navy-100">© 2026 BlutdruckHelfer · Medizinischer Inhaltsstand: Dezember 2026 · <span class="placeholder !bg-transparent !text-amber-50">[PLATZHALTER: Name der medizinisch verantwortlichen Ärztin / des Arztes &amp; Datum der Freigabe]</span></p>
+  </div>
+</footer>
+
+<script src="assets/js/main.js" defer></script>
+
+</body>
+</html>
