@@ -19,7 +19,7 @@ Ruhige, barrierefreie und leitlinienbasierte Informations- und Hilfe-Website fü
 - `src/data/glossary.json` – Fachwörterbuch (steuert Inline-Tooltips & Glossar-Seite)
 - `src/assets/img/` – Optimierte KI-Illustrationen (WebP + JPG) und schematische SVG-Grafiken
 - `src/js/` – Modulare Vanilla-JS-Skripte (`fontsize-init.js`, `main.js`, `helfer.js`)
-- `build.mjs` – Statischer Generator (baut `dist/` und aktualisiert `REVIEW-FREIGABE.md`)
+- `build.mjs` – Statischer Generator (baut die fertigen HTML-Seiten und `assets/` direkt ins Repository-Root für GitHub Pages auf `main /` und aktualisiert `REVIEW-FREIGABE.md`)
 - `REVIEW-FREIGABE.md` – Automatisch erzeugte Prüfliste aller Stellen, die vor Live-Schaltung ärztlich freigegeben werden müssen
 
 ## Lokal bauen & ansehen
@@ -28,4 +28,4 @@ npm install
 npm run build
 npm run preview
 ```
-Die fertige statische Website liegt anschließend im Ordner `dist/` und kann auf jedem statischen Webserver ohne Backend betrieben werden.
+Die fertige statische Website liegt direkt im Repository-Root (`index.html`, `assets/`, …) und wird ohne Backend z. B. über GitHub Pages (`main /`) ausgeliefert.

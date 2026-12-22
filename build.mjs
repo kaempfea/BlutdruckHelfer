@@ -8,7 +8,7 @@ import { fileURLToPath } from 'node:url';
 
 const root = dirname(fileURLToPath(import.meta.url));
 const SRC = join(root, 'src');
-const OUT = join(root, 'dist');
+const OUT = root;
 
 const glossary = JSON.parse(readFileSync(join(SRC, 'data/glossary.json'), 'utf8')).terms;
 const sourcesData = JSON.parse(readFileSync(join(SRC, 'data/sources.json'), 'utf8'));
@@ -93,11 +93,13 @@ function render(file) {
   return html;
 }
 
-// ---- Build ----
-if (existsSync(OUT)) rmSync(OUT, { recursive: true });
-mkdirSync(join(OUT, 'assets/img'), { recursive: true });
-mkdirSync(join(OUT, 'assets/fonts'), { recursive: true });
-mkdirSync(join(OUT, 'assets/js'), { recursive: true });
+// ---- Build (direkt ins Repo-Root für GitHub Pages auf main/) ----
+const assetsOut = join(OUT, 'assets');
+if (existsSync(assetsOut)) rmSync(assetsOut, { recursive: true });
+mkdirSync(join(assetsOut, 'img'), { recursive: true });
+mkdirSync(join(assetsOut, 'fonts'), { recursive: true });
+mkdirSync(join(assetsOut, 'js'), { recursive: true });
+writeFileSync(join(OUT, '.nojekyll'), '');
 
 for (const f of readdirSync(join(SRC, 'pages')).filter((f) => f.endsWith('.html'))) {
   writeFileSync(join(OUT, f), render(f));
